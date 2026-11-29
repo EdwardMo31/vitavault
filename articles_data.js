@@ -1,6 +1,92 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2fb18467a5",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "实验表明，海马体有助于人们从熟悉的模式中推断出新的关系",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-11-28",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-11-hippocampus-people-infer-relationships-familiar.html",
+    "evidence": "B",
+    "summary": "在试图理解一种新情况或新场景时，人类通常会尝试弄清所涉不同要素之间的联系……",
+    "body": [
+      {
+        "t": "p",
+        "x": "When trying to understand a new situation or scenario, humans usually try to work out connections between the different elements involved.…"
+      }
+    ]
+  },
+  {
+    "id": "c4b893d39e8",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "50岁以后每晚睡9个小时可能是一个令人惊讶的警示信号",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-11-28",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+    "evidence": "B",
+    "summary": "一项大型的芬兰研究表明，50岁以后睡眠的质量和时长可能会影响您的职业生涯长度……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career.…"
+      }
+    ]
+  },
+  {
+    "id": "c94cf23291f",
+    "systems": [
+      "lungs",
+      "immune"
+    ],
+    "cover": "",
+    "title": "为什么普通感冒会诱发哮喘发作：一种蛋白质可能引发两种炎症",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-11-28",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
+    "evidence": "B",
+    "summary": "普通感冒可以迅速引发哮喘发作，其中鼻病毒等呼吸道病毒是最常见的诱因……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits.…"
+      }
+    ]
+  },
+  {
+    "id": "caa69c945fd",
+    "systems": [
+      "immune",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "耶鲁大学的科学家们可能找到了少食抗衰老的捷径",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-28",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "evidence": "B",
+    "summary": "耶鲁大学的研究人员发现，适度的热量限制可以减少与衰老和慢性炎症相关的免疫蛋白，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation,…"
+      }
+    ]
+  },
+  {
     "id": "c0659fff110",
     "systems": [
       "brain"
@@ -83,6 +169,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "The body relies on a finely tuned network of receptors that unlock their docking sites in response to specific chemical signals.…"
+      }
+    ]
+  },
+  {
+    "id": "c875a1c3569",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "您的每日咖啡可能会以意想不到的方式改变您的肠道",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-27",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+    "evidence": "B",
+    "summary": "一项新研究表明，经常喝咖啡可能会以意想不到的方式改变消化系统的运作方式……",
+    "body": [
+      {
+        "t": "p",
+        "x": "New research suggests that drinking coffee regularly may change how the digestive system works in surprising ways.…"
       }
     ]
   },
