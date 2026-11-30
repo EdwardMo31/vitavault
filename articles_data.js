@@ -1,6 +1,90 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0448af2ba7",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "增强细胞能量可能有助于恢复衰老感觉神经元的蛋白质生成",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-11-30",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-11-boosting-cellular-energy-protein-production.html",
+    "evidence": "B",
+    "summary": "您有没有感受过脚趾撞痛的滋味？为了将此类信号从脚部传递到大脑，我们的身体含有专门的神经元……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Have you ever felt the pain of a stubbed toe? To carry such signals from the foot to the brain, our bodies contain specialized neurons,…"
+      }
+    ]
+  },
+  {
+    "id": "c518f0eb8d2",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "一项新研究表明，自来水供应的不稳定性对儿童健康的影响远超以往的认知。",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-11-30",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-11-unpredictable-access-affects-child-health.html",
+    "evidence": "B",
+    "summary": "家庭中间歇性但可预测的自来水供应可能与全天候的持续供水一样，能够保护儿童的公共健康……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Intermittent but predictable tap water supply in homes may protect pediatric public health just as well as continuous 24/7 service,…"
+      }
+    ]
+  },
+  {
+    "id": "c923974c443",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "“孕期脑”效应可能在分娩后持续2年",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-11-30",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-11-pregnancy-brain-effects-years-delivery.html",
+    "evidence": "B",
+    "summary": "怀孕可以改变脑部周围的液体流动方式，而脑部“废物清除”系统的变化在婴儿出生后很长一段时间内仍会持续……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Pregnancy can reroute the way fluid flows around the brain, and changes to the brain's \"waste clearance\" system can last long after the baby is born.…"
+      }
+    ]
+  },
+  {
+    "id": "c2a8d2957b3",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "这款抗衰老保健品仅需60分钟即可改善血管功能",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-29",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+    "evidence": "B",
+    "summary": "一种针对衰老多种机制的营养补充剂改善了血管功能，降低了动脉僵硬度……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness,…"
+      }
+    ]
+  },
+  {
     "id": "c2fb18467a5",
     "systems": [
       "whole"
