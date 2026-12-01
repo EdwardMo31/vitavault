@@ -1,6 +1,153 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c12191d20e3",
+    "systems": [
+      "immune"
+    ],
+    "cover": "",
+    "title": "Vaccine designed specifically for Bundibugyo ebolavirus enters efficacy testing in the DRC",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-01",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-vaccine-specifically-bundibugyo-ebolavirus-efficacy.html",
+    "evidence": "B",
+    "summary": "The ChAdOx1 BDBV vaccine, developed in collaboration with the Serum Institute of India (SII),…",
+    "body": [
+      {
+        "t": "p",
+        "x": "The ChAdOx1 BDBV vaccine, developed in collaboration with the Serum Institute of India (SII),…"
+      }
+    ]
+  },
+  {
+    "id": "c38085f21c1",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/health-policy_clinical-care_clinician_stethoscope_clipboard_2_minute_medicine.webp",
+    "title": "Remibrutinib met the primary endpoint in RECHARGE-2 but not RECHARGE-1 for hidradenitis suppurativa",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-01",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/remibrutinib-met-the-primary-endpoint-in-recharge-2-but-not-recharge-1-for-hidradenitis-suppurativa/",
+    "evidence": "A",
+    "summary": "Remibrutinib met the primary endpoint in one of two phase 3 hidradenitis suppurativa trials, with topline response estimates not reported.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Remibrutinib met the primary endpoint in one of two phase 3 hidradenitis suppurativa trials, with topline response estimates not reported.…"
+      }
+    ]
+  },
+  {
+    "id": "c70b5ea8002",
+    "systems": [
+      "hormones"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/7DpltJN1MSK96Rlh6DFNxp/41064511173a6cce4aa293ad97229d4d/what-changes-in-your-metabolism-could-mean.jpg",
+    "title": "Could your metabolism be trying to tell you something?",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-01",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/healthy-living/could-your-metabolism-be-trying-to-tell-you-something",
+    "evidence": "B",
+    "summary": "Some health changes are hard to miss. Others creep up quietly - your trousers feel a little tighter around the waist,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Some health changes are hard to miss. Others creep up quietly - your trousers feel a little tighter around the waist,…"
+      }
+    ]
+  },
+  {
+    "id": "c7f1be96721",
+    "systems": [
+      "immune"
+    ],
+    "cover": "",
+    "title": "Why some keto diets fuel inflammation instead of fighting it",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-01",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+    "evidence": "B",
+    "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation,…"
+      }
+    ]
+  },
+  {
+    "id": "c8a8c48a4b2",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "Focused ultrasound reveals how two deep brain regions turn motivation into action",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-01",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-focused-ultrasound-reveals-deep-brain.html",
+    "evidence": "B",
+    "summary": "You see something tasty and want to grab it right away. But you'd rather put off a difficult phone call.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "You see something tasty and want to grab it right away. But you'd rather put off a difficult phone call.…"
+      }
+    ]
+  },
+  {
+    "id": "cc67057775b",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/pharmacology_medication-safety_pill_organizer_childproof_cap_2_minute_medicine.webp",
+    "title": "Obexelimab misses the primary endpoint in topline phase 2 SunStone lupus results",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-01",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/obexelimab-misses-the-primary-endpoint-in-topline-phase-2-sunstone-lupus-results/",
+    "evidence": "A",
+    "summary": "Obexelimab did not meet the primary endpoint in the phase 2 SunStone trial, although SRI-4 response rates numerically favored treatment over placebo.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Obexelimab did not meet the primary endpoint in the phase 2 SunStone trial, although SRI-4 response rates numerically favored treatment over placebo.…"
+      }
+    ]
+  },
+  {
+    "id": "cf279a4e042",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/weekly_rewind_five_medical_studies_UPDATED_watermark_04_collage_matched_2_minute_medicine.webp",
+    "title": "2 Minute Medicine Rewind November 30, 2026",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-01",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/2-minute-medicine-rewind-november-30-2026/",
+    "evidence": "A",
+    "summary": "1. ABBV-CLS-7262, an integrated stress response (ISR) inhibitor, reduced ISR pathway activity but did not significantly affect ALS progression in…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. ABBV-CLS-7262, an integrated stress response (ISR) inhibitor, reduced ISR pathway activity but did not significantly affect ALS progression in…"
+      }
+    ]
+  },
+  {
     "id": "c0448af2ba7",
     "systems": [
       "brain"
@@ -18,6 +165,69 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Have you ever felt the pain of a stubbed toe? To carry such signals from the foot to the brain, our bodies contain specialized neurons,…"
+      }
+    ]
+  },
+  {
+    "id": "c0afad2d7fb",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "Ancient skulls challenge decades of thinking about human evolution",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-11-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+    "evidence": "B",
+    "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than…",
+    "body": [
+      {
+        "t": "p",
+        "x": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than…"
+      }
+    ]
+  },
+  {
+    "id": "c2af9386819",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "600 years of collective happiness research points to one surprisingly simple secret",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-11-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "evidence": "B",
+    "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful…"
+      }
+    ]
+  },
+  {
+    "id": "c47ad753165",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+    "evidence": "B",
+    "summary": "A massive analysis involving more than 8.8 million people has uncovered troubling links between ultra-processed foods and eight major health…",
+    "body": [
+      {
+        "t": "p",
+        "x": "A massive analysis involving more than 8.8 million people has uncovered troubling links between ultra-processed foods and eight major health…"
       }
     ]
   },
@@ -60,6 +270,49 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Pregnancy can reroute the way fluid flows around the brain, and changes to the brain's \"waste clearance\" system can last long after the baby is born.…"
+      }
+    ]
+  },
+  {
+    "id": "cc69a8c59b1",
+    "systems": [
+      "immune",
+      "gut"
+    ],
+    "cover": "",
+    "title": "One of the most widely used food additives may trigger gut inflammation",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+    "evidence": "B",
+    "summary": "A common food additive found in countless everyday products may have a troubling effect on gut health.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "A common food additive found in countless everyday products may have a troubling effect on gut health.…"
+      }
+    ]
+  },
+  {
+    "id": "cef7c0d944e",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-11-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+    "evidence": "B",
+    "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism,…"
       }
     ]
   },
@@ -612,6 +865,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Young adults with a progressive rise in fasting blood sugar levels over multiple decades were more likely to have worse cognitive health by midlife.…"
+      }
+    ]
+  },
+  {
+    "id": "cdc653b78e3",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!F31v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F831612fd-9616-4ec1-b634-05fcabda95f0_1080x1080.png",
+    "title": "Prevagen™ and the Brain",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-11-25",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/prevagen-and-the-brain",
+    "evidence": "C",
+    "summary": "Guaranteed to Make You as Smart as a Jellyfish",
+    "body": [
+      {
+        "t": "p",
+        "x": "Guaranteed to Make You as Smart as a Jellyfish"
       }
     ]
   },
