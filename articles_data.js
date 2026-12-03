@@ -1,6 +1,258 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c01f118d923",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/4RTKeUS1N96E2YzKV1ilTe/bc33b246a7db3df6fb85c02ba02c9f62/shutterstock_2808566363.jpg",
+    "title": "两全其美——如何在节假日期间进行减肥治疗",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-03",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/treatment-medication/the-best-of-both-worlds-how-to-navigate-the-festive-season-on-weight-loss-treatments",
+    "evidence": "B",
+    "summary": "对我们中的许多人来说，圣诞节意味着尽情享受。想想看，烤制晚餐配上琳琅满目的配菜，还有吃不完的馅饼和巧克力……",
+    "body": [
+      {
+        "t": "p",
+        "x": "For many of us, Christmas equals indulgence. Think roast dinners piled high with all the trimmings, endless mince pies and chocolates,…"
+      }
+    ]
+  },
+  {
+    "id": "c473d1cd614",
+    "systems": [
+      "skin"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/2ycS0Qo7GVgbZu0yYFOMAB/d0b2f098fa7c7b162c076806f76e765b/shutterstock_1570442089.jpg",
+    "title": "环境如何影响皮肤状况",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-03",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/general-health/how-your-environment-affects-skin-conditions",
+    "evidence": "B",
+    "summary": "您知道吗？您的居住和工作地点会对您的肌肤健康产生重大影响……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Did you know that where you live and work can have a major impact on the health of your skin?…"
+      }
+    ]
+  },
+  {
+    "id": "ce0c6973faf",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6tahN9ayDMuOi1RVrFdzyz/1310a7af792f5b1123aefa10b806d77e/shutterstock_2852879007.jpg",
+    "title": "什么是普罗塞克微笑？今年圣诞节保护牙齿的建议",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-03",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/oral-dental-care/what-is-a-prosecco-smile-tips-to-protect-your-teeth-this-christmas",
+    "evidence": "B",
+    "summary": "一杯气泡普罗塞克葡萄酒可能会为您的庆祝活动增添光彩，但它并不总能为您的牙齿带来同样的效果……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A glass of bubbling Prosecco may add sparkle to your celebrations, but it doesn't always do the same for your teeth.…"
+      }
+    ]
+  },
+  {
+    "id": "ce9d3d02495",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6I0tG1WUu8bIIxBE208nKA/23c434cb92c82b65c2ddb3639a83993c/shutterstock_2713923569.jpg",
+    "title": "如何应对减肥治疗后“食物杂念”复发的恐惧",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-03",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/treatment-medication/how-to-cope-with-the-fear-of-food-noise-returning-after-weight-loss-treatment",
+    "evidence": "B",
+    "summary": "对于有些人来说，停止减肥治疗最困难的部分是想到“食物杂念”会卷土重来……",
+    "body": [
+      {
+        "t": "p",
+        "x": "For some people, the hardest part of stopping weight loss treatment is the thought of food noise coming back.…"
+      }
+    ]
+  },
+  {
+    "id": "c3001aac914",
+    "systems": [
+      "hormones"
+    ],
+    "cover": "",
+    "title": "决定β细胞成熟和运作的钙通道",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-02",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-calcium-channel-cells-mature.html",
+    "evidence": "B",
+    "summary": "胰腺中的β细胞释放胰岛素，这是唯一能降低血糖的激素……",
+    "body": [
+      {
+        "t": "p",
+        "x": "β-cells in the pancreas release insulin, the only hormone that lowers blood glucose.…"
+      }
+    ]
+  },
+  {
+    "id": "c3b6ec1d5ea",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "耶鲁大学科学家开发出脑机接口，让您用意念玩电子游戏",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-02",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "evidence": "B",
+    "summary": "耶鲁大学的研究人员开发了一种技术，让人们经过不到一小时的训练就能用意念控制电子游戏……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training.…"
+      }
+    ]
+  },
+  {
+    "id": "c493b49171d",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "学单词更快的小孩在人生中占有先机",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-02",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-toddlers-words-faster-life.html",
+    "evidence": "B",
+    "summary": "幼儿识别和学习新词的速度可能为他们的未来发展提供早期线索，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The speed at which toddlers recognize and learn new words may offer an early clue to their future development,…"
+      }
+    ]
+  },
+  {
+    "id": "cb96d42f6b1",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/pediatrics_child-health_girl_lunchbox_sneaker_2_minute_medicine.webp",
+    "title": "司美格鲁肽（Wegovy）在肥胖儿童中显著降低BMI",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-02",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/semaglutide-wegovy-shows-significant-bmi-reduction-in-children-with-obesity/",
+    "evidence": "A",
+    "summary": "1. 在研究的第68周，使用司美格鲁肽（Wegovy）的参与者的体重指数（BMI）下降了13.5%，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. At week 68 of the study, participants' body mass index (BMI) decreased by 13.5% with semaglutide (Wegovy),…"
+      }
+    ]
+  },
+  {
+    "id": "cd502bf4cbb",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "超加工食品可能仅在两周内就改变您的大脑",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-02",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+    "evidence": "B",
+    "summary": "仅仅两周的超加工食品摄入就可能改变年轻成年人大脑对奖励性食物的反应……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods.…"
+      }
+    ]
+  },
+  {
+    "id": "ce8cd21fab4",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "与大麻相关的急诊就诊与50岁以上成年人跌倒风险升高相关",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-02",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-cannabis-emergency-linked-higher-fall.html",
+    "evidence": "B",
+    "summary": "老年人大麻使用相关的急诊就诊与随后因跌倒而就诊的风险增加相关，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Emergency department visits related to cannabis use among older adults are associated with an increased risk of subsequent visits for falls,…"
+      }
+    ]
+  },
+  {
+    "id": "cef2d16359c",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/gastroenterology_esophagitis_esophagus_pill_water_2_minute_medicine.webp",
+    "title": "在嗜酸性食管炎2期主要结果中，沃诺拉赞达到了组织学和吞咽困难终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-02",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/vonoprazan-met-histologic-and-dysphagia-endpoints-in-topline-phase-2-eosinophilic-esophagitis-results/",
+    "evidence": "A",
+    "summary": "在患有嗜酸性粒细胞性食管炎的成年人中，与安慰剂相比，每日一次20 mg的伏诺拉赞达到了组织学和吞咽困难的终点……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Among adults with eosinophilic esophagitis, vonoprazan 20 mg once daily met histologic and dysphagia endpoints compared with placebo.…"
+      }
+    ]
+  },
+  {
+    "id": "cf935120242",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "一种常见的甜味剂含有可破坏人类DNA的化学物质",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-02",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+    "evidence": "B",
+    "summary": "在常见的代糖蔗糖素中发现的一种化学物质，它在消化过程中产生，会损害人体细胞中的DNA……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells,…"
+      }
+    ]
+  },
+  {
     "id": "c12191d20e3",
     "systems": [
       "immune"
