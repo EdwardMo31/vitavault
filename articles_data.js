@@ -1,6 +1,27 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "cb8b9bc501d",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/5RFj2bhmGCOs8EcJRbx92g/4b3ba03d7fd35b317d8531adf4a08fdd/shutterstock_2696516959.jpg",
+    "title": "为什么我在圣诞节会生病？了解节日压力和冬季健康",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-04",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/general-health/why-do-i-get-ill-at-christmas-understanding-festive-stress-and-winter-health",
+    "evidence": "B",
+    "summary": "对于我们中的许多人来说，随着圣诞节的临近，开始感到不适并不罕见……",
+    "body": [
+      {
+        "t": "p",
+        "x": "It's not uncommon for many of us to start feeling ill as Christmas day approaches.…"
+      }
+    ]
+  },
+  {
     "id": "c01f118d923",
     "systems": [
       "whole"
@@ -22,6 +43,28 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c2a2723dab3",
+    "systems": [
+      "brain",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "一种与男性寿命缩短相关的热门健脑保健品成分",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-03",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+    "evidence": "B",
+    "summary": "酪氨酸是一种存在于富含蛋白质的食物和常见健脑保健品中的氨基酸，其含量较高……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements,…"
+      }
+    ]
+  },
+  {
     "id": "c473d1cd614",
     "systems": [
       "skin"
@@ -39,6 +82,175 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Did you know that where you live and work can have a major impact on the health of your skin?…"
+      }
+    ]
+  },
+  {
+    "id": "c4b50443307",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/cardiology_atrial-fibrillation_heart_atria_sparks_ribbon_2_minute_medicine.webp",
+    "title": "与射频消融术相比，脉冲电场消融术可减轻阵发性心房颤动成年患者的手术中疼痛",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-03",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/pulsed-field-ablation-may-lower-intra-operative-pain-compared-with-radiofrequency-catheter-ablation-for-adults-with-paroxysmal-atrial-fibrillation/",
+    "evidence": "A",
+    "summary": "1. 对于接受清醒镇静下导管消融的阵发性心房颤动成年患者，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In adults with paroxysmal atrial fibrillation undergoing catheter ablation under conscious sedation,…"
+      }
+    ]
+  },
+  {
+    "id": "c82902e39a9",
+    "systems": [
+      "immune",
+      "muscles"
+    ],
+    "cover": "",
+    "title": "红肉和健身补品中含有一种可能助长炎症的营养物质",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-03",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+    "evidence": "B",
+    "summary": "耶鲁大学的研究人员发现，左旋肉碱是一种在红肉中含量丰富且在健身补剂中很受欢迎的营养素，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements,…"
+      }
+    ]
+  },
+  {
+    "id": "c83c07ab5a2",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "如何在化疗期间获得禁食的好处……而实际上并不禁食",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-03",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/how-to-get-the-benefit-of-fasting-during-chemotherapywithout-actually-fasting/",
+    "evidence": "B",
+    "summary": "我们如何通过食物来复制禁食的保护作用？化疗期间的短期禁食可能开始解决……",
+    "body": [
+      {
+        "t": "p",
+        "x": "How might we replicate the protective effects of fasting with food? Short-term food withdrawal during chemotherapy may begin to solve the…"
+      }
+    ]
+  },
+  {
+    "id": "c96a0bb28db",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/pharmacology_medication-use_older_woman_tablets_water_2_minute_medicine.webp",
+    "title": "III期主要结果显示，与安慰剂相比，Ubrogepant减少了经期偏头痛天数",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-03",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/ubrogepant-reduced-menstrual-migraine-days-versus-placebo-in-topline-phase-3-results/",
+    "evidence": "A",
+    "summary": "在3期MOSAIC研究中，与安慰剂相比，ubrogepant在535名患有经期偏头痛的女性中减少了经期偏头痛天数……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In 535 women with menstrual migraine, ubrogepant reduced perimenstrual migraine days versus placebo in the phase 3 MOSAIC study.…"
+      }
+    ]
+  },
+  {
+    "id": "c9b7a10d2c1",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/psychiatry_depression_young_man_cloud_seedling_2_minute_medicine.webp",
+    "title": "一项研究发现，超过三分之一的美国青年表示使用生成式人工智能来获得心理健康支持。",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-03",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/more-than-1-in-3-us-young-adults-report-using-generative-ai-for-mental-health-support-study-finds/",
+    "evidence": "A",
+    "summary": "1. 在这项调查研究中，美国18至24岁的青年中有34.1%表示曾使用生成式人工智能（AI）聊天机器人……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In this survey study, 34.1% of young adults aged 18 to 24 years in the US reported ever using generative artificial intelligence (AI) chatbots for…"
+      }
+    ]
+  },
+  {
+    "id": "ca3eaaf5bb0",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/emergency-medicine_acute-pain_stretcher_cold_pack_tablets_2_minute_medicine.webp",
+    "title": "肌肉注射依托考昔（Arcoxia）和双氯芬酸（Voltaren）在骨科疼痛的治疗中可能具有相似的疗效",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-03",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/intramuscular-etoricoxib-arcoxia-and-diclofenac-voltaren-may-have-similar-effectiveness-in-the-management-of-orthopedic-pain/",
+    "evidence": "A",
+    "summary": "1. 肌内注射依托考昔（Arcoxia）和双氯芬酸（Voltaren）在减轻骨科疼痛方面有效且安全……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Intramuscular etoricoxib (Arcoxia) and diclofenac (Voltaren) are effective and safe for reducing orthopedic pain.…"
+      }
+    ]
+  },
+  {
+    "id": "cb125b599be",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "这种广受欢迎的发酵食品可能有助于将纳米塑料排出体外",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-03",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+    "evidence": "B",
+    "summary": "从泡菜中分离出的一种有益细菌可能提供了一种意想不到的方法，帮助人体消除纳米塑料……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics.…"
+      }
+    ]
+  },
+  {
+    "id": "cc077980481",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "短短20分钟的锻炼就能激发与记忆相关的脑电波爆发",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-03",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+    "evidence": "B",
+    "summary": "一次20分钟的锻炼就能引发大脑中与学习和记忆相关的神经元网络活动的激增……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory.…"
       }
     ]
   },
@@ -81,6 +293,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "For some people, the hardest part of stopping weight loss treatment is the thought of food noise coming back.…"
+      }
+    ]
+  },
+  {
+    "id": "cf13be92b7c",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "正念冥想可能缓解疼痛、渴望和压力",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-03",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-mindfulness-meditation-ease-pain-cravings.html",
+    "evidence": "B",
+    "summary": "正念冥想是否可以成为治疗身心疾病的良药？……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Can mindfulness meditation be good medicine for both mental and physical ills?…"
       }
     ]
   },
