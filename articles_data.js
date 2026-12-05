@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c3f27f811f7",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/1ruw1gevlfEP30nBqEYqi2/cc34ba44c58c74329c8c301be6c326cc/shutterstock_2559067271.jpg",
+    "title": "感冒时该吃什么",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-05",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/chest-lungs/what-to-eat-when-you-have-a-cold",
+    "evidence": "B",
+    "summary": "在一年中的某些时候，似乎您看到的每一个人都在擤鼻涕、咳嗽……",
+    "body": [
+      {
+        "t": "p",
+        "x": "At certain times of the year, it seems that every other person you see is sniffling, coughing,…"
+      }
+    ]
+  },
+  {
+    "id": "c88c904054c",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6idTTXL75U7U97GxX2hMkZ/62a992b9917907fe538aa19d20f6b18b/shutterstock_2521862853.jpg",
+    "title": "让自己快乐起来——独身圣诞节自我关爱指南",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-05",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/mental-health/make-your-own-merry-a-self-care-guide-for-a-solo-christmas",
+    "evidence": "B",
+    "summary": "圣诞节通常与亲情和庆祝活动联系在一起，因此独自度过圣诞节可能会加剧无助、悲伤和忧郁的情绪……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Christmas is often associated with connection and celebration, so spending it by yourself can heighten feelings of inadequacy, sadness, and grief.…"
+      }
+    ]
+  },
+  {
     "id": "cb8b9bc501d",
     "systems": [
       "brain"
@@ -22,6 +64,48 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "cbd04550402",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/geriatrics_chronic-conditions_smiling_older_man_dots_2_minute_medicine.webp",
+    "title": "2021-2023年，美国男性的平均血清睾酮水平略高于2011-2016年。",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-04",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/average-serum-testosterone-was-modestly-higher-among-us-men-in-2021-2023-than-in-2011-2016/",
+    "evidence": "A",
+    "summary": "在年龄≥ 20岁的美国男性中，2021-2023年的调整后平均血清总睾酮水平高于2011-2016年的汇总水平……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Among US men aged ≥ 20 years, adjusted mean serum total testosterone was higher in 2021-2023 than in pooled 2011-2016.…"
+      }
+    ]
+  },
+  {
+    "id": "cd49888a8e8",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "全球气温飙升至新的——令人担忧的——纪录水平",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-04",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-global-temperatures-soared-worrisome.html",
+    "evidence": "B",
+    "summary": "科学家表示，全球变暖已进入令人担忧的新阶段。全球平均气温一直保持在2摄氏度（3.6华氏度）以上……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Global warming has entered alarming new territory, scientists say. Average global temperatures have stayed more than 2 degrees Celsius (3.6 degrees…"
+      }
+    ]
+  },
+  {
     "id": "c01f118d923",
     "systems": [
       "whole"
@@ -39,6 +123,28 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "For many of us, Christmas equals indulgence. Think roast dinners piled high with all the trimmings, endless mince pies and chocolates,…"
+      }
+    ]
+  },
+  {
+    "id": "c203dd9849b",
+    "systems": [
+      "brain",
+      "muscles"
+    ],
+    "cover": "",
+    "title": "科学家发现了一条隐藏的大脑回路，使运动更加有效",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-03",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+    "evidence": "B",
+    "summary": "一项新研究表明，大脑可能是身体通过运动来增强耐力的隐藏引擎……",
+    "body": [
+      {
+        "t": "p",
+        "x": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise.…"
       }
     ]
   },
