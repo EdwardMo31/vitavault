@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c20c302c3bb",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "跟踪运动中的身体以治疗下肢损伤",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-05",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html",
+    "evidence": "B",
+    "summary": "一位孕妇走进实验室，准备自愿参加一项研究。但她不是来做产前检查或抽血的，而是……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A pregnant woman walks into a lab, ready to volunteer for a research study. But instead of a prenatal checkup or a blood draw,…"
+      }
+    ]
+  },
+  {
+    "id": "c225d969545",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "疼痛的遗传学：大规模研究揭示了全基因组中的新关联",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-05",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html",
+    "evidence": "B",
+    "summary": "人们可能会在身体的不同部位经历不同程度的疼痛，持续时间或长或短……",
+    "body": [
+      {
+        "t": "p",
+        "x": "People can experience pain of varying intensity in different parts of their bodies and for longer or shorter periods.…"
+      }
+    ]
+  },
+  {
     "id": "c3f27f811f7",
     "systems": [
       "whole"
@@ -22,6 +64,27 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c43b0567fc4",
+    "systems": [
+      "heart"
+    ],
+    "cover": "",
+    "title": "科学家在心脏内发现一个隐藏的备用能量系统",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-05",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+    "evidence": "B",
+    "summary": "研究人员发现了一种隐藏的能量储备系统，有助于在压力时期保护心脏免受衰竭……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress.…"
+      }
+    ]
+  },
+  {
     "id": "c88c904054c",
     "systems": [
       "whole"
@@ -39,6 +102,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Christmas is often associated with connection and celebration, so spending it by yourself can heighten feelings of inadequacy, sadness, and grief.…"
+      }
+    ]
+  },
+  {
+    "id": "ca6ac017fae",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/psychiatry_depression-treatment_barometer_kite_bud_vase_2_minute_medicine.webp",
+    "title": "一项长期抗抑郁药研究发现持续治疗缓解的差异",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-05",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/long-term-antidepressant-study-finds-differences-in-sustained-treatment-response/",
+    "evidence": "A",
+    "summary": "1. 研究发现，依他普仑（Lexapro）、度洛西汀（Cymbalta）和阿戈美拉汀（Valdoxan）的持续缓解率高于氟西汀……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. The study found that escitalopram (Lexapro), duloxetine (Cymbalta), and agomelatine (Valdoxan) had higher sustained response rates than fluoxetine…"
       }
     ]
   },
