@@ -1,6 +1,111 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c6e833bedfb",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "科学家发现了一种我们一直在丢弃的令人惊讶的蛋白质来源",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-07",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+    "evidence": "B",
+    "summary": "常见的万寿菊花朵可能蕴藏着一种令人惊喜的可持续植物性蛋白质新来源的关键……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein.…"
+      }
+    ]
+  },
+  {
+    "id": "cd91238bc6b",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "实验室培养的周细胞有助于恢复小鼠的血脑屏障",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-07",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-lab-grown-pericytes-blood-brain.html",
+    "evidence": "B",
+    "summary": "南加州大学（USC）的一项新研究表明，由人干细胞培育的体外培养周细胞具有与体外培养原代人……相似的分子机制。",
+    "body": [
+      {
+        "t": "p",
+        "x": "New research from USC shows that lab-grown pericytes made from human stem cells have molecular machinery similar to that of cultured primary human…"
+      }
+    ]
+  },
+  {
+    "id": "c06fd13cfc9",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "生酮饮食可能会出于所有错误的原因导致体重减轻",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-06",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
+    "evidence": "B",
+    "summary": "生酮饮食的减肥效果可能取决于两个被忽视的因素：蛋白质摄入量和遗传因素……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics.…"
+      }
+    ]
+  },
+  {
+    "id": "c621ff50d9f",
+    "systems": [
+      "heart"
+    ],
+    "cover": "",
+    "title": "热门助眠保健品与心力衰竭风险升高90%有关",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-06",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+    "evidence": "B",
+    "summary": "长期使用褪黑激素与心力衰竭、住院等风险显著增加有关……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization,…"
+      }
+    ]
+  },
+  {
+    "id": "cf70d608bfa",
+    "systems": [
+      "heart"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/cardiology_blood-pressure_woman_bp_cuff_artery_2_minute_medicine.webp",
+    "title": "在汇总队列中，心血管风险因素和生物标志物轨迹在首次心血管事件发生前30年内出现分化",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-06",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/cardiovascular-risk-factor-and-biomarker-trajectories-diverged-up-to-3-decades-before-first-cardiovascular-events-in-pooled-cohorts/",
+    "evidence": "A",
+    "summary": "1. 发生心血管事件的女性和男性均表现出较低的高密度脂蛋白胆固醇、较低的体育活动水平……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Both females and males who experienced cardiovascular events demonstrated lower high-density lipoprotein cholesterol, physical activity,…"
+      }
+    ]
+  },
+  {
     "id": "c20c302c3bb",
     "systems": [
       "whole"
@@ -123,6 +228,48 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "1. The study found that escitalopram (Lexapro), duloxetine (Cymbalta), and agomelatine (Valdoxan) had higher sustained response rates than fluoxetine…"
+      }
+    ]
+  },
+  {
+    "id": "cc8907085cc",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "热门的乳制品替代品可能会导致您缺乏四种必需营养素",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-05",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+    "evidence": "B",
+    "summary": "用植物性替代品取代乳制品可能会带来被忽视的营养成本……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost.…"
+      }
+    ]
+  },
+  {
+    "id": "cf297fd111b",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "活到100岁的人都有一个令人惊讶的肠道细菌特征",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-05",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+    "evidence": "B",
+    "summary": "科学家们已经发现，与人类超长寿命相关的肠道细菌可能具有保护作用……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity.…"
       }
     ]
   },
