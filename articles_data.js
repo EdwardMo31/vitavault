@@ -1,6 +1,112 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2545337cb7",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/pediatrics_rare-disease_boy_cell_glowing_spheres_2_minute_medicine.webp",
+    "title": "在主要1/2期结果中，Zafinofusp alfa使脑脊液硫酸乙酰肝素降低了90%以上",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-08",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/zafinofusp-alfa-reduced-cerebrospinal-fluid-heparan-sulfate-by-more-than-90-in-topline-phase-1-2-results/",
+    "evidence": "A",
+    "summary": "在患有粘多糖贮积症IIIA型的儿童和其他参与者中，zafinofusp alfa使脑脊液硫酸乙酰肝素降低了90%以上……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In children and other participants with mucopolysaccharidosis type IIIA, zafinofusp alfa reduced cerebrospinal fluid heparan sulfate by more than 90%…"
+      }
+    ]
+  },
+  {
+    "id": "c58c92eb69f",
+    "systems": [
+      "lungs",
+      "muscles"
+    ],
+    "cover": "",
+    "title": "在炎热天气进行剧烈运动时，额外的呼吸用力会减少皮肤的血流量",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-08",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-extra-effort-skin-blood-intense.html",
+    "evidence": "B",
+    "summary": "在炎热环境下运动时，皮肤血流量增加，通过让血液将热量从……带走，从而帮助防止体温过度升高。",
+    "body": [
+      {
+        "t": "p",
+        "x": "During exercise in the heat, skin blood flow increases to help prevent excessive rises in body temperature by allowing the blood to carry heat from…"
+      }
+    ]
+  },
+  {
+    "id": "c721c032270",
+    "systems": [
+      "senses"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/2wPjX1vuD7Nv4zyQwEmR7E/99927b1b3872ded8db4b62f8693a4480/shutterstock_2747729025.jpg",
+    "title": "寒冷的天气会使耳鸣加重吗？",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-08",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/ear-nose-throat/can-cold-weather-make-tinnitus-worse",
+    "evidence": "B",
+    "summary": "耳鸣会导致您听到声音，例如铃声、嗡嗡声或嗡嗡声，而这些声音并非来自外部……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Tinnitus causes you to hear sounds, such as ringing, buzzing, or humming, when there is no external source.…"
+      }
+    ]
+  },
+  {
+    "id": "cb1e31e8a95",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/13pu7CxuUMNn1nJhVjAh8n/3e3d4a7cdce0b1b276884c126d7efb0c/Lifestyle_Image_3.jpg",
+    "title": "圣诞节礼物指南：HUAWEI WATCH D3——一款认真对待您健康的智能手表",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-08",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/blood-pressure/christmas-gift-guide-huawei-watch-d3-a-smartwatch-that-takes-your-health-seriously",
+    "evidence": "B",
+    "summary": "想找一款与众不同的圣诞礼物吗？HUAWEI WATCH D3将现代智能手表的便利性与……相结合。",
+    "body": [
+      {
+        "t": "p",
+        "x": "Looking for a Christmas gift that's a little different? The HUAWEI WATCH D3 combines the convenience of a modern smartwatch with something rather…"
+      }
+    ]
+  },
+  {
+    "id": "cfe5e2fc65f",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/glp1_basal_insulin_discontinuation_UPDATED_watermark_04_collage_matched_2_minute_medicine.webp",
+    "title": "在 III 期主要结果中，Retatrutide 带来的体重减轻幅度大于替尔泊肽",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-08",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/retatrutide-produced-greater-weight-loss-than-tirzepatide-in-topline-phase-3-results/",
+    "evidence": "A",
+    "summary": "在礼来的III期主要结果中，在80周时，与替尔泊肽相比，Retatrutide在肥胖成年患者中实现了更大的体重减轻……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Among adults with obesity, retatrutide produced greater weight loss than tirzepatide at 80 weeks in Lilly’s topline phase 3 results.…"
+      }
+    ]
+  },
+  {
     "id": "c6e833bedfb",
     "systems": [
       "nutrition"
