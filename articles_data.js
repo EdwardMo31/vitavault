@@ -1,6 +1,111 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c4be6af7b03",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "您在“慷慨星期二”的善举",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-09",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/what-you-gave-back-on-givingtuesday/",
+    "evidence": "B",
+    "summary": "在“慷慨星期二”，600多名支持者捐赠了近6万美元，用于维持营养科学的免费性……",
+    "body": [
+      {
+        "t": "p",
+        "x": "On Giving Tuesday, more than 600 supporters gave nearly $60,000 to keep nutrition science free.…"
+      }
+    ]
+  },
+  {
+    "id": "c924bc3a7f9",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/hepatology_liver-biopsy_liver_microscope_slide_2_minute_medicine.webp",
+    "title": "Lanifibranor NATiV3试验完成了对患有MASH和F2/F3期纤维化的成年患者的72周治疗期",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-09",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/lanifibranor-nativ3-trial-completes-72-week-treatment-period-in-adults-with-mash-and-f2-f3-fibrosis/",
+    "evidence": "A",
+    "summary": "经活检证实患有非肝硬化MASH和F2/F3期纤维化的成年患者完成了为期72周的兰尼菲班诺与安慰剂的随机对照试验……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Adults with biopsy-proven non-cirrhotic MASH and F2/F3 fibrosis completed a 72-week randomized trial of lanifibranor versus placebo.…"
+      }
+    ]
+  },
+  {
+    "id": "cc7249aa0aa",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/36c6TbymoF91Bq8dFuHANe/1433b149de94e2ee74809b2bf13a55cd/shutterstock_2456833189.jpg",
+    "title": "低度和无酒精——我们为何要重新思考庆祝方式",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-09",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/healthy-living/low-and-alcohol-free-why-were-rethinking-how-we-celebrate",
+    "evidence": "B",
+    "summary": "圣诞集市正热闹非凡，对我们中的许多人来说，我们的社交日程表上满满当当，全是工作聚会和与……共度时光。",
+    "body": [
+      {
+        "t": "p",
+        "x": "The Christmas markets are in full swing, and for many of us, our social diaries are bursting at the seams with work parties and spending time with…"
+      }
+    ]
+  },
+  {
+    "id": "ce28f63d09a",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6sPSmcXPGFDtbHaw6tTueV/da7129bff661eac9aa975739f69d7bfa/shutterstock_2393236839.jpg",
+    "title": "为什么我吃完饭后会感到极度疲倦？",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-09",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/signs-symptoms/why-do-i-have-extreme-fatigue-after-eating",
+    "evidence": "B",
+    "summary": "饭后感到疲倦是很常见的现象，特别是当您过量享用特别丰盛和美味的食物时……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Feeling tired after eating a meal is common - especially if you've over-indulged on something particularly big and delicious.…"
+      }
+    ]
+  },
+  {
+    "id": "ce87e7ce9bd",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/cardiology_heart-disease_anatomical_heart_ecg_leads_2_minute_medicine.webp",
+    "title": "智能手表心电图读数用于检测心房颤动",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-09",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/smartwatch-ecg-readings-for-atrial-fibrillation/",
+    "evidence": "A",
+    "summary": "1. Apple Watch的算法检测房颤的总体灵敏度为96.1%，特异性为97.9%……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. The Apple Watch's algorithm detected atrial fibrillation with 96.1% sensitivity and 97.9% specificity overall,…"
+      }
+    ]
+  },
+  {
     "id": "c2545337cb7",
     "systems": [
       "whole"
@@ -65,6 +170,27 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c73c043c0ba",
+    "systems": [
+      "immune"
+    ],
+    "cover": "",
+    "title": "科学家发现了体内隐藏的炎症“关闭开关”",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-08",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+    "evidence": "B",
+    "summary": "伦敦大学学院的科学家们发现了一种有助于身体抑制炎症的天然机制……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation,…"
+      }
+    ]
+  },
+  {
     "id": "cb1e31e8a95",
     "systems": [
       "whole"
@@ -82,6 +208,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Looking for a Christmas gift that's a little different? The HUAWEI WATCH D3 combines the convenience of a modern smartwatch with something rather…"
+      }
+    ]
+  },
+  {
+    "id": "cfbea0815e4",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "您的大脑有一个隐藏的过滤器，有助于决定保留哪些记忆",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-08",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+    "evidence": "B",
+    "summary": "科学家们已经发现，杏仁核起着强大的记忆过滤器作用……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have discovered that the amygdala acts as a powerful memory filter,…"
       }
     ]
   },
@@ -145,6 +292,28 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "New research from USC shows that lab-grown pericytes made from human stem cells have molecular machinery similar to that of cultured primary human…"
+      }
+    ]
+  },
+  {
+    "id": "cf48a93f554",
+    "systems": [
+      "gut",
+      "hormones"
+    ],
+    "cover": "",
+    "title": "常见的甜味剂可能具有持续数代人的隐性影响",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-07",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+    "evidence": "B",
+    "summary": "科学家们发现，三氯蔗糖和甜叶菊可以破坏小鼠的肠道细菌，并改变代谢健康指标，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice,…"
       }
     ]
   },
