@@ -1,6 +1,238 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c00ba6aa6f9",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "旁逸斜出：智能眼镜利用声音评估面瘫",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-10",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-side-tracked-smartglasses-facial-paralysis.html",
+    "evidence": "B",
+    "summary": "康奈尔大学的研究人员开发出一种由人工智能驱动的智能眼镜，能够跟踪和比较面部两侧的动作，适用于……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Cornell researchers have developed AI-powered smartglasses that track and compare movements on each side of the face in people experiencing…"
+      }
+    ]
+  },
+  {
+    "id": "c0439ec3710",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/second%20batch%20featured/neurology_migraine_cgrp_signal_relief_2_minute_medicine.webp",
+    "title": "与安慰剂相比，A型阿波吐林毒素可减少成人发作性和慢性偏头痛的每月偏头痛天数",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-10",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/abobotulinumtoxina-reduced-monthly-migraine-days-versus-placebo-in-adults-with-episodic-and-chronic-migraine/",
+    "evidence": "A",
+    "summary": "在3期BEOND项目中，与安慰剂相比，A型阿波毒素可减少患有发作性或慢性偏头痛的成年患者的每月偏头痛天数……",
+    "body": [
+      {
+        "t": "p",
+        "x": "AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic or chronic migraine in the phase 3 BEOND program.…"
+      }
+    ]
+  },
+  {
+    "id": "c42c6e2e443",
+    "systems": [
+      "brain",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "科学家将常见的儿童食品与焦虑、攻击性和多动症联系起来",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-10",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+    "evidence": "B",
+    "summary": "在三岁时摄入更多超加工食品的儿童，更可能出现焦虑、攻击性、多动症……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity,…"
+      }
+    ]
+  },
+  {
+    "id": "c439bede256",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/31E49edpgfhtd9hgocuIL6/cc11e0bff268ecc87e148ce1e8054b84/shutterstock_2068813571.jpg",
+    "title": "冬季天气会加重关节疼痛吗？",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-10",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/bones-joints-muscles/can-winter-weather-make-joint-pain-worse",
+    "evidence": "B",
+    "summary": "当天气变冷时，许多有关节和骨骼问题的人通常会觉得他们的病情加重……",
+    "body": [
+      {
+        "t": "p",
+        "x": "When the weather becomes colder, many people with joint and bone issues often feel like their condition gets worse.…"
+      }
+    ]
+  },
+  {
+    "id": "c6148f27863",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "在为期12周的减肥试验中，早间和晚间间歇性禁食的效果不相上下",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-10",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-early-late-intermittent-fasting-toe.html",
+    "evidence": "B",
+    "summary": "间歇性禁食已成为社交媒体上的热门话题，有些人下午5点后就不再进食……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Intermittent fasting has become quite the trend on social media, with some people not eating anything past 5 p.m.…"
+      }
+    ]
+  },
+  {
+    "id": "c6b05d156d0",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "我们对完美睡眠的执念，可能正是让我们无法入睡的原因",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-10",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+    "evidence": "B",
+    "summary": "对3000年睡眠史的迷人探索揭示了奇异的疗法、危险的治疗……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments,…"
+      }
+    ]
+  },
+  {
+    "id": "c73552557a6",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "更好地刺激大脑的秘诀可能全在于时机",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-10",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+    "evidence": "B",
+    "summary": "研究人员发现，大脑的持续活动蕴含着重要线索，揭示了大脑将如何对电刺激做出反应……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.…"
+      }
+    ]
+  },
+  {
+    "id": "c8a31c8e11e",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "研究：带薪病假可能有助于儿童获得心理健康护理",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-10",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-paid-sick-children-mental-health.html",
+    "evidence": "B",
+    "summary": "对于有工作的父母来说，为孩子获得心理健康护理的费用可能比治疗本身还要高……",
+    "body": [
+      {
+        "t": "p",
+        "x": "For working parents, getting mental health care for a child can cost more than the treatment itself.…"
+      }
+    ]
+  },
+  {
+    "id": "cb5d3a671de",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "关于膳食纤维补充剂的最新消息：肠道细菌可能有助于为人们匹配膳食纤维补充剂",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-10",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-scoop-fiber-supplements-gut-bacteria.html",
+    "evidence": "B",
+    "summary": "我们为了促进健康而撒入冰沙中的膳食纤维补充剂，有可能被量身定制，以支持人们的具体健康目标……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The fiber supplements we sprinkle into our smoothies to boost our wellness could potentially be tailored to support specific health goals for people,…"
+      }
+    ]
+  },
+  {
+    "id": "cbc86114135",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "一种广受欢迎的超级食物可能有助于对抗维生素B12缺乏症",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-10",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+    "evidence": "B",
+    "summary": "通过操控光照条件，科学家们将螺旋藻转化成了一种可持续的生物活性维生素B12来源，其效果可与……媲美。",
+    "body": [
+      {
+        "t": "p",
+        "x": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals…"
+      }
+    ]
+  },
+  {
+    "id": "cfeea40822b",
+    "systems": [
+      "senses"
+    ],
+    "cover": "",
+    "title": "听着：预防和治疗听力损失的证据",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-10",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/listen-up-the-evidence-on-preventing-and-treating-hearing-loss/",
+    "evidence": "B",
+    "summary": "听力损失是否不可避免？例如，在美国，年龄相关性听力损失影响到约四分之一的60多岁人群……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Is hearing loss inevitable? In the United States, for instance, age-related hearing loss affects about a quarter of those in their 60s,…"
+      }
+    ]
+  },
+  {
     "id": "c4be6af7b03",
     "systems": [
       "nutrition"
