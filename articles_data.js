@@ -1,6 +1,196 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0662d2f75d",
+    "systems": [
+      "heart"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/12/cardiology_inclisiran_orion4_cardiovascular-events_paper-shield_2_minute_medicine.webp",
+    "title": "在中年高胆固醇男性中，服用普伐他汀5年可减少30年内的心血管事件",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-11",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/five-years-of-pravastatin-reduced-cardiovascular-events-over-30-years-in-middle-aged-men-with-high-cholesterol/",
+    "evidence": "A",
+    "summary": "与服用安慰剂的中年高胆固醇男性相比，服用普伐他汀五年后，30年内发生心血管事件的几率更低……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Middle-aged men with high cholesterol assigned pravastatin for five years had fewer cardiovascular events over 30 years than those assigned placebo.…"
+      }
+    ]
+  },
+  {
+    "id": "c1d73c61804",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/19cwzaLAgbREnfVLpFK8ZT/53218c304065d4036843f899eb9162a8/shutterstock_1930922852.jpg",
+    "title": "展望圣诞节后的生活——在节日过后寻找快乐",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-11",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/mental-health/looking-forward-after-christmas-finding-joy-beyond-the-festive-season",
+    "evidence": "B",
+    "summary": "礼物已经拆开，晚餐已经吃完，节日巧克力也快吃完了。又一年的大日子结束了……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The presents have been opened, dinner has been eaten, and the festive chocolates are nearly finished. The big day is over for another year.…"
+      }
+    ]
+  },
+  {
+    "id": "c4094df2809",
+    "systems": [
+      "gut"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6A0mRcSHFY0th6W6pMwXA0/0ae18460c9e70917db8868309eb5dcb1/shutterstock_2852878737.jpg",
+    "title": "圣诞晚餐后感到不适或疼痛？以下是可能的原因",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-11",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/healthy-living/discomfort-or-pain-after-christmas-dinner-heres-what-could-be-causing-it",
+    "evidence": "B",
+    "summary": "您是否正处于节日庆祝活动的巅峰期，却饱受胃痛、腹胀或恶心的困扰？……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Are you in the thick of the festivities and struggling with stomach pain, bloating, or nausea?…"
+      }
+    ]
+  },
+  {
+    "id": "c4eeb4a9e15",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/16eiMWdqZQL8fKmgXZJxNd/fd53b062cc5d4e383c42a7162d853c10/shutterstock_2837119233.jpg",
+    "title": "为什么小小的举动比我们想象的更重要",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-11",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/mental-health/why-small-gestures-matter-more-than-we-think",
+    "evidence": "B",
+    "summary": "这是一个欢乐的季节——但也许更重要的是，这是一个彼此陪伴的季节……",
+    "body": [
+      {
+        "t": "p",
+        "x": "‘Tis the season to be jolly - but, perhaps more importantly, it’s the season to be there for each other.…"
+      }
+    ]
+  },
+  {
+    "id": "c83175fd1d5",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "宝宝知道怎么睡觉吗？还是我们需要教他们？",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-11",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-babies.html",
+    "evidence": "B",
+    "summary": "所有人都被设定为要睡觉，包括婴儿。这可能会让许多正在努力让宝宝在白天小睡的新手父母感到惊讶……",
+    "body": [
+      {
+        "t": "p",
+        "x": "All humans are programmed to sleep, babies included. That might surprise many new parents who are struggling to get their baby to nap during the day…"
+      }
+    ]
+  },
+  {
+    "id": "c8382b59269",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "全脂还是脱脂？牛奶脂肪的科学比我们想象的要复杂得多",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-11",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-skim-science-fat-complex-thought.html",
+    "evidence": "B",
+    "summary": "几十年来，数百万消费者一直认为，购物篮中一盒脱脂牛奶代表着他们为健康取得的一小步胜利……",
+    "body": [
+      {
+        "t": "p",
+        "x": "For decades, millions of consumers have believed that the carton of skim milk in their shopping basket marked a small victory for their health.…"
+      }
+    ]
+  },
+  {
+    "id": "ca4bba1d764",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "将记忆卸载到技术中可以将其从大脑中删除：这为什么可能有助于您的待办事项清单",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-11",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-offloading-memories-technology-delete-brain.html",
+    "evidence": "B",
+    "summary": "您的记忆存储在哪里？许多哲学家和科学家认为，答案不仅在于“你的大脑”，也存在于你周围的世界中：……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Where are your memories stored? Many philosophers and scientists argue that the answer is not just \"in your brain\" but also in the world around you:…"
+      }
+    ]
+  },
+  {
+    "id": "cb74c54c732",
+    "systems": [
+      "brain",
+      "nutrition"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/6HXwh8Q25qz3UCgSk3yLfH/d71b49d65eb6db4e6308efabcd15005d/shutterstock_2724778113.jpg",
+    "title": "如何避免在无聊时吃零食",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-11",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/diet-and-nutrition/how-to-avoid-snacking-when-you-are-bored",
+    "evidence": "B",
+    "summary": "无聊时吃零食是一种情绪化饮食，与生理性饥饿无关……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Snacking when we're bored is a form of emotional eating that has nothing to do with physical hunger.…"
+      }
+    ]
+  },
+  {
+    "id": "cd577c780cc",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/public-health_smoking-cessation_woman_cigarettes_vape_row_2_minute_medicine.webp",
+    "title": "仅使用电子烟可能与更厚的中央凹下脉络膜厚度相关",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-11",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/exclusive-e-cigarette-use-may-be-associated-with-greater-subfoveal-choroidal-thickness/",
+    "evidence": "A",
+    "summary": "1. 在这项横断面研究中，仅使用电子烟的参与者具有更大的中央凹下脉络膜厚度（SFCT）……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In this cross-sectional study, participants who only used electronic cigarettes (e-cigarettes) had greater subfoveal choroidal thickness (SFCT)…"
+      }
+    ]
+  },
+  {
     "id": "c00ba6aa6f9",
     "systems": [
       "whole"
@@ -39,6 +229,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic or chronic migraine in the phase 3 BEOND program.…"
+      }
+    ]
+  },
+  {
+    "id": "c3db4c25f04",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/health-policy_primary-care-workload_doctor_clock_folders_2_minute_medicine.webp",
+    "title": "住院医师报告称，在当前的医疗体系中，住院医师的工作越来越不可持续",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-10",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/hospitalists-report-hospitalist-work-as-increasingly-unsustainable-within-current-systems-of-care/",
+    "evidence": "A",
+    "summary": "1. 在这项针对美国各地医院医生的混合方法定性研究中，医院医生报告了其工作要求和强度，具体如下……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In this mixed-methods qualitative study of hospitalists around the U.S., hospitalists reported the demands and intensity of their work as…"
       }
     ]
   },
