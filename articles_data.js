@@ -1,6 +1,69 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c3187f41cda",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "在针对难治性淋巴瘤的III期临床试验中，Epcoritamab联合来那度胺的疗效优于标准化学免疫治疗",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-12",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html",
+    "evidence": "B",
+    "summary": "一项将埃普科单抗与来那度胺（E-Len）联合使用的无化疗试验性方案优于标准化学免疫治疗，其通过降低……",
+    "body": [
+      {
+        "t": "p",
+        "x": "An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the…"
+      }
+    ]
+  },
+  {
+    "id": "c4f7ff8b0fc",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "感冒后还在咳嗽和流鼻涕吗？这是怎么回事",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-12",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-sniffling-cold.html",
+    "evidence": "B",
+    "summary": "即使感冒最严重的时期已经过去，咳嗽、流鼻涕或鼻塞有时也会持续数周……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks.…"
+      }
+    ]
+  },
+  {
+    "id": "ce263bf7986",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/12/hematology_amyloidosis_prot001_early-trial_vial-starting-gate_2_minute_medicine.webp",
+    "title": "在一项针对颏下脂肪减少的1期研究中，AYP-101的耐受性良好",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-12",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/ayp-101-was-well-tolerated-in-a-phase-1-study-of-submental-fat-reduction/",
+    "evidence": "A",
+    "summary": "在一项针对颏下脂肪的1期研究中，接受高达500 mg单次剂量或安慰剂的成年人对AYP-101的耐受性良好……",
+    "body": [
+      {
+        "t": "p",
+        "x": "AYP-101 was well tolerated in adults receiving single doses up to 500 mg or placebo in a phase 1 study of submental fat.…"
+      }
+    ]
+  },
+  {
     "id": "c0662d2f75d",
     "systems": [
       "heart"
