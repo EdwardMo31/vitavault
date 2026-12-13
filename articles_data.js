@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c92f27217cc",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "",
+    "title": "即使不运动，肌酸也有助于增肌和增强力量",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-13",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+    "evidence": "B",
+    "summary": "一项为期12周的研究发现，即使没有有计划的锻炼，肌酸补充剂也能帮助中年成年人增加瘦组织和力量……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise…"
+      }
+    ]
+  },
+  {
+    "id": "c2f59f3c26a",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "医生现在敦促更多婴儿尽早接种麻疹疫苗",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-12",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+    "evidence": "B",
+    "summary": "随着麻疹的广泛传播，根据美国……学院的新指南，更多婴儿和幼儿可以更早接种疫苗。",
+    "body": [
+      {
+        "t": "p",
+        "x": "With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of…"
+      }
+    ]
+  },
+  {
     "id": "c3187f41cda",
     "systems": [
       "brain"
