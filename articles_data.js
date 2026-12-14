@@ -1,6 +1,112 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c1531c7d6af",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/hematology_lymphoma_woman_lymph_node_cells_2_minute_medicine.webp",
+    "title": "与苯达莫司汀联合利妥昔单抗相比，泽布替尼联合利妥昔单抗改善了既往未治疗的套细胞淋巴瘤患者的无进展生存期",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-14",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/zanubrutinib-plus-rituximab-improved-progression-free-survival-versus-bendamustine-plus-rituximab-in-previously-untreated-mantle-cell-lymphoma/",
+    "evidence": "A",
+    "summary": "对于既往未接受治疗的套细胞淋巴瘤成人患者，泽布替尼联合利妥昔单抗与苯达莫司汀联合利妥昔单抗相比，可改善无进展生存期……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Zanubrutinib plus rituximab improved progression-free survival versus bendamustine plus rituximab in adults with previously untreated mantle cell…"
+      }
+    ]
+  },
+  {
+    "id": "c34eb53677f",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "斯坦福大学科学家指出您对蛋白质的5个误解",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-14",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+    "evidence": "B",
+    "summary": "从富含蛋白质的薯片到强化瓶装水，美国人对蛋白质的痴迷已达到惊人的程度……",
+    "body": [
+      {
+        "t": "p",
+        "x": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels.…"
+      }
+    ]
+  },
+  {
+    "id": "c39b7ef1431",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "研究人员建议在疟疾流行地区对患有镰状细胞病的儿童进行疟疾化学预防的审查",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-14",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
+    "evidence": "B",
+    "summary": "一项新研究对两种预防疟疾的药物进行了比较，发现与疟疾相关的住院率有所下降……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A new study has compared two preventive malaria medicines and found a reduction in malaria-associated hospital admissions.…"
+      }
+    ]
+  },
+  {
+    "id": "c9a10d150f9",
+    "systems": [
+      "heart",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "早期试验表明，石榴化合物可使心脏功能提升多达80%",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-14",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+    "evidence": "B",
+    "summary": "食用石榴后产生的天然化合物可能掌握着治疗一种常见且众所周知难以治愈的心力衰竭的关键……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure.…"
+      }
+    ]
+  },
+  {
+    "id": "cf20a521827",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "填补学校数据中的空白有助于应对青少年心理健康危机",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-14",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-gaps-school-tackle-youth-mental.html",
+    "evidence": "B",
+    "summary": "皇家霍洛威大学的研究人员发现，虽然学校在塑造年轻人的心理健康方面发挥着重要作用，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers at Royal Holloway have found that while schools play an important role in shaping young people's mental health,…"
+      }
+    ]
+  },
+  {
     "id": "c92f27217cc",
     "systems": [
       "muscles"
