@@ -1,6 +1,175 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c195cb4b19d",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/endocrinology_weight-loss_man_coiled_belt_salad_2_minute_medicine.webp",
+    "title": "Trevogrumab 在使用司美格鲁肽（Wegovy）减肥期间保留了肌肉",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-15",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/trevogrumab-preserved-muscle-during-semaglutide-wegovy-weight-loss/",
+    "evidence": "A",
+    "summary": "1. Trevogrumab能够将瘦肌肉质量的流失减少一半，同时在各组中仍保持相同的总体体重减轻。2.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Trevogrumab was able to halve lean muscle mass loss while still maintaining the same overall weight loss across groups. 2.…"
+      }
+    ]
+  },
+  {
+    "id": "c43cc7f4b58",
+    "systems": [
+      "muscles",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "研究为加强健康饮食激励计划提供了蓝图",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-15",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-blueprint-healthy-incentive.html",
+    "evidence": "B",
+    "summary": "2024年，布朗大学和罗德岛大学（URI）的研究人员牵头对该国首个州级淡水……进行了评估。",
+    "body": [
+      {
+        "t": "p",
+        "x": "In 2024, researchers from Brown University and the University of Rhode Island (URI) led an evaluation of the country's first state-level fresh…"
+      }
+    ]
+  },
+  {
+    "id": "c4c8a4a41b3",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "生活在贫困地区的女性在剖宫产时更有可能接受全身麻醉",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-15",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-women-deprived-areas-general-anesthesia.html",
+    "evidence": "B",
+    "summary": "根据一项新研究，生活在贫困地区的女性在剖宫产时接受全身麻醉的可能性显著更高……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Women who live in disadvantaged areas are significantly more likely to be given general anesthesia for a cesarean birth, according to new research.…"
+      }
+    ]
+  },
+  {
+    "id": "c53f7bc21b3",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/4szik3Yvdig8sk5svKEEGP/5d2bf9beb998c0d09e647bdc89d6dfed/shutterstock_2642363403.jpg",
+    "title": "讨好他人——将他人置于首位的隐性代价",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-15",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/mental-health/people-pleasing-the-hidden-cost-of-putting-others-first",
+    "evidence": "B",
+    "summary": "讨好型人格是一个常用术语，指我们意识到自己总是将他人的需求置于自己的需求之上……",
+    "body": [
+      {
+        "t": "p",
+        "x": "People pleasing is a term that's often used when we recognise we're consistently putting the needs of others before our own.…"
+      }
+    ]
+  },
+  {
+    "id": "c7d4fc047ca",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/3JkMVx8uNVuiOP50Hy8Yju/f437afd7e7c8d515f82dd502d3427e22/shutterstock_2221050057.jpg",
+    "title": "避免从家中成员那里感染冬季病毒的5种方法",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-15",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/general-health/5-ways-to-avoid-catching-a-winter-bug-from-someone-in-your-household",
+    "evidence": "B",
+    "summary": "冬季病菌可能产生多米诺骨牌效应。我们都曾有过这样的经历：下班后，有人走进家门，我们顿时感到一阵沮丧……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Winter bugs can have a domino effect. We’ve all experienced that sinking feeling when someone walks through the front door after work,…"
+      }
+    ]
+  },
+  {
+    "id": "cba8a15628f",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "等待结束：现在如何不再受伤！",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-15",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/the-wait-is-over-how-not-to-hurt-out-now/",
+    "evidence": "B",
+    "summary": "等待结束了！正式消息：《如何避免受伤》今天出版了！我的新书揭示了最新的循证研究，阐明了如何……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The wait is over! It’s official: How Not to Hurt is out today! My new book brings the latest evidence-based research to light, revealing how […]"
+      }
+    ]
+  },
+  {
+    "id": "cc829f3f350",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/3CqUJfyWiqDsIRokvlQchj/3bbe8c867fcdb9647464bf0f66ed3cc8/shutterstock_1308807199.jpg",
+    "title": "什么是愉悦的运动？如何找到您真正喜欢的运动",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-15",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/healthy-living/what-is-joyful-movement-how-to-find-exercise-you-actually-enjoy",
+    "evidence": "B",
+    "summary": "我们都听过这样的建议：每周至少锻炼150分钟，分散在五天内……",
+    "body": [
+      {
+        "t": "p",
+        "x": "We’ve all heard the advice - aim for at least 150 minutes of exercise each week, spread across five days.…"
+      }
+    ]
+  },
+  {
+    "id": "cd68d10e852",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/neurology_eeg_electrode_cap_brain_waves_2_minute_medicine.webp",
+    "title": "父母收入较高可能与新生儿脑部活动更活跃相关",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-15",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/higher-parental-income-may-be-associated-with-greater-newborn-brain-activity/",
+    "evidence": "A",
+    "summary": "1. 在这项队列研究中，较高的产前收入与所有频率下脑电图（EEG）的绝对功率更高相关……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In this cohort study, higher prenatal income was associated with greater whole-brain electroencephalography (EEG) absolute power in all frequency…"
+      }
+    ]
+  },
+  {
     "id": "c1531c7d6af",
     "systems": [
       "whole"
@@ -82,6 +251,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure.…"
+      }
+    ]
+  },
+  {
+    "id": "cc684d8dd89",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/language_barriers_end_of_life_care_UPDATED_watermark_04_collage_matched_2_minute_medicine.webp",
+    "title": "残疾成年人在医疗保健机构中更可能遭受歧视和低质量的护理",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-14",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/disabled-adults-more-likely-to-experience-discrimination-and-low-quality-care-in-health-care-settings/",
+    "evidence": "A",
+    "summary": "1. 在美国，与……的成年人相比，残疾成年人遭受歧视和/或低质量医疗保健的可能性高出57.5%。",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In the United States, adults who are disabled were 57.5% more likely to experience discrimination and/or low quality healthcare than adults who…"
       }
     ]
   },
