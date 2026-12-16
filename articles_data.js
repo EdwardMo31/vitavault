@@ -1,6 +1,217 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0ca136a5c1",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "科学家们利用我们通常会扔掉的食材来制作更健康的面包",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-16",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+    "evidence": "B",
+    "summary": "新加坡国立大学理学院食品科学与技术系的周伟标教授带领的研究团队表明……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that…"
+      }
+    ]
+  },
+  {
+    "id": "c22c1cb4b80",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "为什么女性睡不着，体育锻炼是睡个好觉的关键吗？",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-women-physical-key-good-night.html",
+    "evidence": "B",
+    "summary": "与男性相比，女性报告的睡眠质量更差、睡眠更零散、失眠的发生率更高，而衰老只会使问题更加恶化……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Women report poorer sleep quality, more fragmented sleep and a higher prevalence of insomnia than men do, and aging only makes the problem worse.…"
+      }
+    ]
+  },
+  {
+    "id": "c4405c79f4b",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/gastroenterology_ulcerative-colitis_colon_broth_organizer_2_minute_medicine.webp",
+    "title": "在3期主要结果中，tulisokibart达到了溃疡性结肠炎的诱导和维持缓解终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-16",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/in-topline-phase-3-results-tulisokibart-met-induction-and-maintenance-remission-endpoints-in-ulcerative-colitis/",
+    "evidence": "A",
+    "summary": "Tulisokibart 在中度至重度活动性溃疡性……成人患者中诱导和维持临床缓解终点的效果与安慰剂的比较",
+    "body": [
+      {
+        "t": "p",
+        "x": "Tulisokibart met induction and maintenance clinical remission endpoints versus placebo in adults with moderately to severely active ulcerative…"
+      }
+    ]
+  },
+  {
+    "id": "c4e0a704680",
+    "systems": [
+      "nutrition",
+      "senses"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/2JEdr1hKWLurzzsT4RpVJH/f42fa86e8cf855f9df98c9515a01de4f/shutterstock_2843356885.jpg",
+    "title": "12种值得信赖的饮食方案，助您实现新年目标",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-16",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/diet-and-nutrition/12-trusted-diets-for-your-new-year-goals",
+    "evidence": "B",
+    "summary": "并非所有新年饮食法都是一时兴起。我们精心挑选了十二种最具科学依据和可持续性的饮食……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Not all New Year diets are fads. We've hand-picked twelve of our most science-backed and sustainable diets,…"
+      }
+    ]
+  },
+  {
+    "id": "c6319ed833b",
+    "systems": [
+      "heart"
+    ],
+    "cover": "",
+    "title": "为什么有些心脏会变大，而另一些心脏会变厚",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-hearts-enlarged-thicken.html",
+    "evidence": "B",
+    "summary": "阿姆斯特丹大学医学中心（阿姆斯特丹心血管科学）在一次大型国际合作中开展的一项新研究……",
+    "body": [
+      {
+        "t": "p",
+        "x": "New research from Amsterdam UMC (Amsterdam Cardiovascular Sciences), conducted within a large international collaboration,…"
+      }
+    ]
+  },
+  {
+    "id": "c63cff29f83",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "长寿的秘诀可能在于减少蛋白质摄入，而不是减少卡路里摄入",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-16",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+    "evidence": "B",
+    "summary": "减少蛋白质摄入可能有助于以远远超出单个细胞的方式延长寿命……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Eating less protein may help extend lifespan in ways that go far beyond individual cells.…"
+      }
+    ]
+  },
+  {
+    "id": "cb0d33129a0",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/gastroenterology_inflammatory-bowel-disease_intestines_peppermint_teacup_2_minute_medicine.webp",
+    "title": "Tulisokibart 在一项 3 期溃疡性结肠炎诱导研究中达到了缓解和关键次要终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-16",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/tulisokibart-met-remission-and-key-secondary-endpoints-in-a-phase-3-ulcerative-colitis-induction-study/",
+    "evidence": "A",
+    "summary": "在患有中度至重度活动性溃疡性结肠炎的成人中，与默沙东的安慰剂相比，tulisokibart达到了第12周的临床缓解终点……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In adults with moderately to severely active ulcerative colitis, tulisokibart met the week 12 clinical remission endpoint versus placebo in Merck’s…"
+      }
+    ]
+  },
+  {
+    "id": "cc6ee24800d",
+    "systems": [
+      "senses"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/2wz4jeYFrlWiVFjLBune9L/fde1fd8c2432e7f8c1f1208ae19255b2/shutterstock_2420061005.jpg",
+    "title": "您是否可能一夜之间失去听力？了解突发性感觉神经性听力损失",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-16",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/ear-nose-throat/can-you-lose-your-hearing-overnight-understanding-sudden-sensorineural-hearing-loss",
+    "evidence": "B",
+    "summary": "人们通常认为，听力损失是我们先天具有的，或者随着年龄的增长而逐渐发展的。然而，情况并非总是如此……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Hearing loss is often thought of as something we're either born with or develop gradually as we get older. However, this isn't always the case.…"
+      }
+    ]
+  },
+  {
+    "id": "cc9b2fd0a57",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "天然性胜过营养性？新研究揭示了消费者如何重新审视超加工食品",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-naturalness-nutrition-reveals-consumers-rethinking.html",
+    "evidence": "B",
+    "summary": "在消费者眼中，是什么让食物变得健康？答案似乎越来越不仅在于其营养价值，还在于其天然程度……",
+    "body": [
+      {
+        "t": "p",
+        "x": "What makes food healthy in the eyes of consumers? Increasingly, the answer appears to lie not only in its nutritional value but also in how natural…"
+      }
+    ]
+  },
+  {
+    "id": "cf7290ab649",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://images.ctfassets.net/xxv4b9mbhlgd/494NwsZ217EYBpQuRi2JrZ/c34d7494b133b32e48774703e05f19f0/shutterstock_2714400755.jpg",
+    "title": "新年新我：为什么在2027年重塑自我可能对您的心理健康有害",
+    "org": "Patient.info",
+    "author": "Patient.info",
+    "date": "2026-12-16",
+    "sourceName": "patient.info",
+    "sourceUrl": "https://patient.info/features/mental-health/why-new-years-resolutions-might-be-bad-for-your-mental-health",
+    "evidence": "B",
+    "summary": "无论您是否决定制定新年计划，1月通常都感觉是提升自我的好时机……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Whether you decide to make New Year's resolutions or not, January often feels like a good time to better yourself.…"
+      }
+    ]
+  },
+  {
     "id": "c195cb4b19d",
     "systems": [
       "muscles"
@@ -103,6 +314,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Winter bugs can have a domino effect. We’ve all experienced that sinking feeling when someone walks through the front door after work,…"
+      }
+    ]
+  },
+  {
+    "id": "cad9154cafe",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "鱼、鸡肉还是牛肉？其中一种与抑郁症风险降低17%有关",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-15",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+    "evidence": "B",
+    "summary": "您食用的肉类是否会影响您患抑郁症和焦虑症的风险？……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Could the type of meat you eat influence your risk of depression and anxiety?…"
       }
     ]
   },
