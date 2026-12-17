@@ -1,6 +1,27 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c03f00eeac6",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "今年圣诞节，家长应“三思而后行”，慎重考虑是否为孩子购买人工智能陪伴玩具",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-parents-ai-companion-toys-kids.html",
+    "evidence": "B",
+    "summary": "《英国医学杂志》（The BMJ）圣诞特刊的一位专家警告称，今年圣诞节，家长在为孩子购买会聊天的AI陪伴玩具之前，应该三思而后行……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Parents should think twice before buying a chatty AI companion toy for their kids this Christmas, warns an expert in the Christmas issue of The BMJ.…"
+      }
+    ]
+  },
+  {
     "id": "c0ca136a5c1",
     "systems": [
       "nutrition"
@@ -128,6 +149,28 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c7c7fa891c6",
+    "systems": [
+      "brain",
+      "immune"
+    ],
+    "cover": "",
+    "title": "单细胞多组学方法揭示了脑细胞如何随着年龄的增长而变化",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html",
+    "evidence": "B",
+    "summary": "随着大脑老化，神经元建立新连接的效率降低，细胞之间的交流速度减慢，炎症加剧……",
+    "body": [
+      {
+        "t": "p",
+        "x": "As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases.…"
+      }
+    ]
+  },
+  {
     "id": "cb0d33129a0",
     "systems": [
       "whole"
@@ -191,6 +234,27 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "cda8aad6bfe",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "孕期焦虑和抑郁：不予治疗可能对母婴造成的潜在风险",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html",
+    "evidence": "B",
+    "summary": "在围产期，大约五分之一的女性会受到焦虑和抑郁的影响，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Anxiety and depression affect approximately 1 in 5 women during the perinatal period,…"
+      }
+    ]
+  },
+  {
     "id": "cf7290ab649",
     "systems": [
       "brain"
@@ -208,6 +272,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Whether you decide to make New Year's resolutions or not, January often feels like a good time to better yourself.…"
+      }
+    ]
+  },
+  {
+    "id": "cfe7ecb820a",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "干细胞移植后，青年人面临着独特的生存需求",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-16",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-young-adults-unique-survivorship-stem.html",
+    "evidence": "B",
+    "summary": "年轻人经常要做出关于自己未来的决定——接受教育、发展职业生涯……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Young adults are often making decisions about their futures—pursuing an education, advancing their careers,…"
       }
     ]
   },
