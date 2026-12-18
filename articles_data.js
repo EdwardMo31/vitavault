@@ -1,6 +1,113 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c10e5c8e24f",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "Back, side or stomach? How to pick the right sleep position for your body",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-17",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-side-stomach-position-body.html",
+    "evidence": "B",
+    "summary": "If you were asked your favorite sleep position, you'd probably be able to answer pretty quickly.",
+    "body": [
+      {
+        "t": "p",
+        "x": "If you were asked your favorite sleep position, you'd probably be able to answer pretty quickly."
+      }
+    ]
+  },
+  {
+    "id": "c1e2192dab2",
+    "systems": [
+      "brain",
+      "muscles"
+    ],
+    "cover": "",
+    "title": "Neuron hyperactivity may contribute to muscle weakness",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-17",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html",
+    "evidence": "B",
+    "summary": "Growing old is inevitable, but the effects of aging may not have to be. According to a new study from the University of Missouri School of Medicine,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Growing old is inevitable, but the effects of aging may not have to be. According to a new study from the University of Missouri School of Medicine,…"
+      }
+    ]
+  },
+  {
+    "id": "c2990a5dde8",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "Mathematicians model the spread of influenza",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-17",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-mathematicians-influenza.html",
+    "evidence": "B",
+    "summary": "Can flu forecasting be more reliable than weather forecasting? That question is driving researchers at the University of Alberta as they collaborate…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Can flu forecasting be more reliable than weather forecasting? That question is driving researchers at the University of Alberta as they collaborate…"
+      }
+    ]
+  },
+  {
+    "id": "c94660ad8f3",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "New guidance on genetic testing for living kidney donor evaluation",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-17",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-guidance-genetic-kidney-donor.html",
+    "evidence": "B",
+    "summary": "The American College of Medical Genetics and Genomics (ACMG) has published a new Points to Consider statement in Genetics in Medicine addressing the…",
+    "body": [
+      {
+        "t": "p",
+        "x": "The American College of Medical Genetics and Genomics (ACMG) has published a new Points to Consider statement in Genetics in Medicine addressing the…"
+      }
+    ]
+  },
+  {
+    "id": "c9665af43c0",
+    "systems": [
+      "skin",
+      "whole"
+    ],
+    "cover": "",
+    "title": "Red light therapy: What does the science tell us?",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-17",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-red-therapy-science.html",
+    "evidence": "B",
+    "summary": "Red light therapy is increasingly marketed for skin health, pain relief and recovery, but what does the scientific evidence actually tell us?…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Red light therapy is increasingly marketed for skin health, pain relief and recovery, but what does the scientific evidence actually tell us?…"
+      }
+    ]
+  },
+  {
     "id": "c03f00eeac6",
     "systems": [
       "whole"
@@ -192,6 +299,27 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "cb2fe82e597",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!inE1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa75b3bbe-0678-4ac5-815f-2b3f88650200_2912x1632.jpeg",
+    "title": "Not Too Old, Not Too Late: How to Start Lifting, and Why It Matters",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-16",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/not-too-old-not-too-late-how-to-start",
+    "evidence": "C",
+    "summary": "Why lifting heavy matters more after 40, and a step-by-step plan for women who've never picked up a barbell",
+    "body": [
+      {
+        "t": "p",
+        "x": "Why lifting heavy matters more after 40, and a step-by-step plan for women who've never picked up a barbell"
+      }
+    ]
+  },
+  {
     "id": "cc6ee24800d",
     "systems": [
       "senses"
@@ -230,6 +358,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "What makes food healthy in the eyes of consumers? Increasingly, the answer appears to lie not only in its nutritional value but also in how natural…"
+      }
+    ]
+  },
+  {
+    "id": "cd24eaf81c8",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!m2DL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a1dcc56-42d1-4c21-94be-579928f10cfa_1134x944.png",
+    "title": "The Dark Side of Exercise: Signs Your Workout Is Working Against You",
+    "org": "The Cell Lab",
+    "author": "Variana Volk",
+    "date": "2026-12-16",
+    "sourceName": "notes.theracellab.com",
+    "sourceUrl": "https://notes.theracellab.com/p/the-dark-side-of-exercise-signs-your",
+    "evidence": "C",
+    "summary": "The minimum effective dose for muscle preservation, healthy aging, and the concept of exercise snacking.",
+    "body": [
+      {
+        "t": "p",
+        "x": "The minimum effective dose for muscle preservation, healthy aging, and the concept of exercise snacking."
       }
     ]
   },
@@ -378,6 +527,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "People pleasing is a term that's often used when we recognise we're consistently putting the needs of others before our own.…"
+      }
+    ]
+  },
+  {
+    "id": "c6fc6a1cc2f",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!na7m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e2d026a-0ed6-4eef-8501-97056ab376ce_1920x1080.png",
+    "title": "Medicare Won’t Pay for Your Mother’s Long-Term Care. Here Are 3 Things to Do This Week",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-15",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/medicare-wont-pay-for-your-mothers",
+    "evidence": "C",
+    "summary": "Medicare stops at 100 days of rehab. Everything after that comes out of her savings, and then often out of yours.",
+    "body": [
+      {
+        "t": "p",
+        "x": "Medicare stops at 100 days of rehab. Everything after that comes out of her savings, and then often out of yours."
       }
     ]
   },
@@ -568,6 +738,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure.…"
+      }
+    ]
+  },
+  {
+    "id": "ca29e7e4cc0",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!x0Jo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F559f9e6f-46f4-4735-86da-7f1cb2cdf474_1456x816.jpeg",
+    "title": "Why Aren’t Doctors Trained to Treat Menopause? The Education Gap Behind Women’s Care",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-14",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/why-arent-doctors-trained-to-treat",
+    "evidence": "C",
+    "summary": "Most doctors and healthcare providers receive little formal training in menopause care.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "Most doctors and healthcare providers receive little formal training in menopause care.…"
       }
     ]
   },
@@ -1183,6 +1374,48 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c67d01425f7",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!Ws6r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f275af0-619f-4fbd-b883-5a7dfd852579_908x698.png",
+    "title": "After Decades of Experimenting With Diets, Here’s What I Eat to Stay Lean, Healthy, and Glowing",
+    "org": "The Cell Lab",
+    "author": "Variana Volk",
+    "date": "2026-12-09",
+    "sourceName": "notes.theracellab.com",
+    "sourceUrl": "https://notes.theracellab.com/p/after-decades-of-experimenting-with",
+    "evidence": "C",
+    "summary": "Simple, nutrient-rich meals for feeling satisfied, staying in shape, and spending less time in the kitchen.",
+    "body": [
+      {
+        "t": "p",
+        "x": "Simple, nutrient-rich meals for feeling satisfied, staying in shape, and spending less time in the kitchen."
+      }
+    ]
+  },
+  {
+    "id": "c8683d917f6",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!7lTn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47e82b6b-c63c-4853-a214-d91c67fa4c28_1672x941.png",
+    "title": "Intercepting Osteoporosis: Why DXA Screening Should Sync with Menopause",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-09",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/intercepting-osteoporosis-why-dxa",
+    "evidence": "C",
+    "summary": "Why waiting until 65 for your first bone density scan means missing the years when bone loss is fastest",
+    "body": [
+      {
+        "t": "p",
+        "x": "Why waiting until 65 for your first bone density scan means missing the years when bone loss is fastest"
+      }
+    ]
+  },
+  {
     "id": "c924bc3a7f9",
     "systems": [
       "whole"
@@ -1369,6 +1602,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Looking for a Christmas gift that's a little different? The HUAWEI WATCH D3 combines the convenience of a modern smartwatch with something rather…"
+      }
+    ]
+  },
+  {
+    "id": "cc376f332d0",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!Rai2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb59b1af1-1bae-464e-ab6f-47d26615692e_3387x1774.jpeg",
+    "title": "Candles, pine and party season: the festive air audit",
+    "org": "The RightDose",
+    "author": "The RightDose",
+    "date": "2026-12-08",
+    "sourceName": "rightshop.substack.com",
+    "sourceUrl": "https://rightshop.substack.com/p/candles-pine-and-party-season-the",
+    "evidence": "C",
+    "summary": "This publication is for people who care about what goes into your body.",
+    "body": [
+      {
+        "t": "p",
+        "x": "This publication is for people who care about what goes into your body."
       }
     ]
   },
