@@ -1,6 +1,132 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2883d68d2b",
+    "systems": [
+      "senses"
+    ],
+    "cover": "",
+    "title": "今年圣诞节要开香槟吗？谨防严重眼部损伤的风险",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-18",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-champagne-christmas-beware-eye-injuries.html",
+    "evidence": "B",
+    "summary": "我和其他人一样喜欢节日季，但作为一名眼科医生，在圣诞节和新年派对上有一种声音让我畏缩：那就是……",
+    "body": [
+      {
+        "t": "p",
+        "x": "I enjoy the festive season as much as anyone, but, as an eye doctor, one sound at Christmas and New Year's parties makes me wince: the pop of a…"
+      }
+    ]
+  },
+  {
+    "id": "c415fa57d6c",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "迷幻药物——从致幻到治疗",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-18",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-psychedelic-medicine-treatment.html",
+    "evidence": "B",
+    "summary": "在安德鲁·沃尔登广受好评的童年回忆录《以各种方式的血腥糟糕》中，首先发生的事情之一是他的继父……",
+    "body": [
+      {
+        "t": "p",
+        "x": "One of the first things that happens in Andrev Walden's acclaimed account of his childhood, \"Bloody Awful in Different Ways,\" is that his stepfather,…"
+      }
+    ]
+  },
+  {
+    "id": "c615ac792f5",
+    "systems": [
+      "senses"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/pediatrics_rsv_baby_hat_humidifier_2_minute_medicine.webp",
+    "title": "尼塞维单抗（Beyfortus）的保护作用在一年内逐渐减弱，并因RSV季节而异",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-18",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/nirsevimab-beyfortus-protection-fades-over-the-year-and-varies-by-rsv-season/",
+    "evidence": "A",
+    "summary": "1. 在 RSV 峰值较晚到来的季节，有效性较低。2.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. The effectiveness was lower in seasons when the RSV peak arrived later. 2.…"
+      }
+    ]
+  },
+  {
+    "id": "c8dad6c9af2",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/12/adolescent-health_adolescent-obesity_tirzepatide_backpack-zip-measure_2_minute_medicine.webp",
+    "title": "礼来的retatrutide在III期TRIUMPH-5试验的主要结果中实现了比替尔泊肽更大的体重减轻效果",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-18",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/lillys-retatrutide-produced-greater-weight-loss-than-tirzepatide-in-topline-phase-3-triumph-5-results/",
+    "evidence": "A",
+    "summary": "根据礼来的TRIUMPH-5主要结果，在肥胖的成年人中，retatrutide在80周时产生的体重减轻大于tirzepatide……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In adults with obesity, retatrutide produced greater weight loss than tirzepatide at 80 weeks, according to Lilly's topline TRIUMPH-5 results.…"
+      }
+    ]
+  },
+  {
+    "id": "c8fa055d240",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "",
+    "title": "当寻找医院需要拨打 4 个或更多电话时",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-18",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-hospital.html",
+    "evidence": "B",
+    "summary": "由金泽大学创新临床研究中心助理教授Keiko Ueno领导的联合研究团队……",
+    "body": [
+      {
+        "t": "p",
+        "x": "A joint research team led by Keiko Ueno, an assistant professor at the Innovative Clinical Research Center at Kanazawa University,…"
+      }
+    ]
+  },
+  {
+    "id": "cb423607abd",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "科学家揭示过快减肥的隐性代价",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-18",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+    "evidence": "B",
+    "summary": "减肥过快可能意味着牺牲的不仅仅是不想要的脂肪……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Losing weight too quickly could mean sacrificing more than just unwanted fat.…"
+      }
+    ]
+  },
+  {
     "id": "c10e5c8e24f",
     "systems": [
       "brain"
@@ -104,6 +230,28 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "Red light therapy is increasingly marketed for skin health, pain relief and recovery, but what does the scientific evidence actually tell us?…"
+      }
+    ]
+  },
+  {
+    "id": "cc50e9b5775",
+    "systems": [
+      "immune",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "几天的高脂饮食可能会引发数周的炎症",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-17",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+    "evidence": "B",
+    "summary": "只需几天高脂饮食，就能显著加剧小鼠的炎症，并使免疫系统在几周后处于过度反应的准备状态……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later.…"
       }
     ]
   },
