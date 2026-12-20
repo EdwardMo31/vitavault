@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "cbead17a828",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "将体力活动转化为可穿戴健康监测的动力",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-19",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html",
+    "evidence": "B",
+    "summary": "如果运动不仅能改善您的健康状况，还能产生监测健康状况所需的电力，那会怎么样？……",
+    "body": [
+      {
+        "t": "p",
+        "x": "What if exercising could not only improve your health but also generate the electricity needed to monitor it?…"
+      }
+    ]
+  },
+  {
+    "id": "cda7c7376d5",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "肝移植后的医疗保健障碍可能导致急诊就诊和住院次数增加",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-19",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html",
+    "evidence": "B",
+    "summary": "器官移植通常是一种挽救生命的治疗方法，并且其效果越来越持久……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Organ transplantation often is a lifesaving and increasingly long-lasting treatment.…"
+      }
+    ]
+  },
+  {
     "id": "c2883d68d2b",
     "systems": [
       "senses"
