@@ -1,6 +1,69 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c513eb2a36d",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "为什么患有多动症的孩子更容易受伤，以及该如何应对",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-20",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-kids-adhd.html",
+    "evidence": "B",
+    "summary": "是不是总是您的孩子冲到路上，或者从树上摔下来摔断胳膊？……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Is it always your child dashing onto the road or falling from a tree and breaking their arm?…"
+      }
+    ]
+  },
+  {
+    "id": "c77c434ceca",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "",
+    "title": "III期临床试验显示，在儿童患者中，非亲缘供者移植的疗效优于标准治疗",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-20",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+    "evidence": "B",
+    "summary": "对于新诊断为重型再生障碍性贫血并接受骨髓移植的儿童和青年人，无失败生存期显著改善……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow…"
+      }
+    ]
+  },
+  {
+    "id": "ca9f1215203",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "“你不是应该休息吗？”为什么孕妇难以保持活跃",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-20",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-shouldnt-resting-pregnant-women-struggle.html",
+    "evidence": "B",
+    "summary": "大多数孕妇都知道体育锻炼对她们有好处，但很少有人能做到充足的锻炼……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Most pregnant women know that physical activity is good for them, yet few get enough of it.…"
+      }
+    ]
+  },
+  {
     "id": "cbead17a828",
     "systems": [
       "whole"
