@@ -1,6 +1,111 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0fdc47db13",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "宿醉并不是节假日饮酒后的唯一问题",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-21",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-hangover-isnt-holiday.html",
+    "evidence": "B",
+    "summary": "从感恩节到新年，日历上满满当当都是派对、祝酒和家庭聚餐……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Between Thanksgiving and New Year's, the calendar fills up with parties, toasts and family dinners.…"
+      }
+    ]
+  },
+  {
+    "id": "c147ce7fb31",
+    "systems": [
+      "immune"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/hematology_itp_platelets_helmet_toothbrush_2_minute_medicine.webp",
+    "title": "诺华的ianalumab在3期VAYHIT1试验中未达到一线免疫性血小板减少症的主要终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-21",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/novartis-ianalumab-misses-the-primary-endpoint-in-the-phase-3-vayhit1-trial-for-first-line-immune-thrombocytopenia/",
+    "evidence": "A",
+    "summary": "对于新诊断的……患者，Ianalumab联合皮质类固醇与单用皮质类固醇相比，未显著改善12个月的停药后稳定缓解。",
+    "body": [
+      {
+        "t": "p",
+        "x": "Ianalumab plus corticosteroids did not significantly improve 12-month stable response off treatment versus corticosteroids alone in newly diagnosed…"
+      }
+    ]
+  },
+  {
+    "id": "c161776a6cf",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "深夜小食还是喝杯水？科学如何看待睡前进食",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-21",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-late-night-snack-glass-science.html",
+    "evidence": "B",
+    "summary": "如果您突然发现自己在睡前渴望进食或饮水，一位专家建议避免大餐和咖啡因。",
+    "body": [
+      {
+        "t": "p",
+        "x": "If you suddenly find yourself craving food or drink right before bed, one expert suggests steering clear of big meals and caffeine."
+      }
+    ]
+  },
+  {
+    "id": "c5a0faaf462",
+    "systems": [
+      "lungs"
+    ],
+    "cover": "",
+    "title": "通过VR实现超越",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-21",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-transcendence-vr.html",
+    "evidence": "B",
+    "summary": "站在大峡谷的边缘，凝视着在天空中舞动的极光，或者观赏尼亚加拉瀑布的飞流直下，都可能……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Standing at the edge of the Grand Canyon, gazing at the northern lights as they dance across the sky or watching water plunge over Niagara Falls can…"
+      }
+    ]
+  },
+  {
+    "id": "c7b2fc50429",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "非洲儿童肥胖的广泛误判可能掩盖了数百万美元的医疗费用",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-21",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-widespread-misclassification-childhood-obesity-africa.html",
+    "evidence": "B",
+    "summary": "当前的肥胖监测标准——体重指数，或更广为人知的BMI——将70%患有……的城市学龄儿童归类错误。",
+    "body": [
+      {
+        "t": "p",
+        "x": "The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with…"
+      }
+    ]
+  },
+  {
     "id": "c513eb2a36d",
     "systems": [
       "whole"
@@ -64,6 +169,27 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c7c09449b6c",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "只需替换三种简单的食物，就能让您的餐食更健康，且价格最多可便宜34%",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-19",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+    "evidence": "B",
+    "summary": "研究人员开发了一种人工智能系统，只需更换一到三种食材，就能让日常膳食更健康、更实惠……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients.…"
+      }
+    ]
+  },
+  {
     "id": "cbead17a828",
     "systems": [
       "whole"
@@ -81,6 +207,28 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "What if exercising could not only improve your health but also generate the electricity needed to monitor it?…"
+      }
+    ]
+  },
+  {
+    "id": "cc335435b8d",
+    "systems": [
+      "brain",
+      "whole"
+    ],
+    "cover": "",
+    "title": "日本科学家在陈年大蒜中发现一种强效抗衰老化合物",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-19",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+    "evidence": "B",
+    "summary": "科学家们发现，熟成大蒜提取物中的一种天然化合物激活了一条令人惊讶的生物学通路，这条通路连接着脂肪组织、大脑……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain,…"
       }
     ]
   },
