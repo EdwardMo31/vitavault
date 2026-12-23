@@ -1,6 +1,175 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2f99b9919a",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "产前接触气候灾害与儿童应激激素和焦虑水平的差异相关",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-23",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-prenatal-exposure-climate-disaster-linked.html",
+    "evidence": "B",
+    "summary": "一场重大风暴的影响可能在天空放晴后持续很长时间，即使对于那些在出生前就经历过风暴的孩子来说也是如此……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The effects of a major storm may last long after the skies clear—even for children who experienced it before they were born.…"
+      }
+    ]
+  },
+  {
+    "id": "c55a157f3fb",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "怀孕期间的自然灾害会影响儿童期的压力",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-23",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-natural-disasters-pregnancy-affect-childhood.html",
+    "evidence": "B",
+    "summary": "为了评估怀孕期间发生的自然灾害与孩子日后经历的压力之间的关系，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "To assess how a natural disaster during pregnancy relates to a child's later experiences of stress,…"
+      }
+    ]
+  },
+  {
+    "id": "c04d8b048fe",
+    "systems": [
+      "skin"
+    ],
+    "cover": "",
+    "title": "雌激素面霜在社交媒体上随处可见。它真的有效吗？",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-22",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-estrogen-cream-social-media.html",
+    "evidence": "B",
+    "summary": "社交媒体网红正在推广雌激素霜，称其可以改善面部皮肤老化，但皮肤科医生表示，几乎没有证据表明它能明显起到作用。",
+    "body": [
+      {
+        "t": "p",
+        "x": "Social media influencers are promoting estrogen cream as a fix for aging facial skin, but dermatologists say there's little proof it visibly helps."
+      }
+    ]
+  },
+  {
+    "id": "c0b809e1e19",
+    "systems": [
+      "senses"
+    ],
+    "cover": "",
+    "title": "2025年美国人口的预期寿命将达到79.3岁",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-22",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-life-years-population.html",
+    "evidence": "B",
+    "summary": "2025年，美国人口的预期寿命为79.3岁，比2024年增加了0.3岁，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In 2025, life expectancy for the U.S. population was 79.3 years, marking a 0.3-year increase from 2024,…"
+      }
+    ]
+  },
+  {
+    "id": "c88bbc8023b",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/hematology_blood-transfusion_red_cells_transfusion_bag_2_minute_medicine.webp",
+    "title": "在 3 期 ACCESS-1 PNH 试验中，再生元的 cemdisiran-pozelimab 不劣于依库珠单抗",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-22",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/regenerons-cemdisiran-pozelimab-was-noninferior-to-eculizumab-in-the-phase-3-access-1-pnh-trial/",
+    "evidence": "A",
+    "summary": "在患有阵发性夜间血红蛋白尿的成年人中，Regeneron 的 cemdisiran-pozelimab 在避免输血方面不逊于依库珠单抗，并且……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In adults with paroxysmal nocturnal hemoglobinuria, Regeneron's cemdisiran-pozelimab was noninferior to eculizumab for transfusion avoidance and…"
+      }
+    ]
+  },
+  {
+    "id": "cccb6917c55",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/allergy_pediatrics_child_pollen_treatment_research_2_minute_medicine.webp",
+    "title": "Stallergenes Greer 的桦树舌下免疫疗法在 3b 期 YOBI 试验中改善了儿童的过敏评分",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-22",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/stallergenes-greers-birch-sublingual-immunotherapy-improved-allergy-scores-in-children-in-the-phase-3b-yobi-trial/",
+    "evidence": "A",
+    "summary": "在桦树花粉诱发的过敏性鼻结膜炎的儿童和青少年中，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "In children and adolescents with birch pollen-induced allergic rhino conjunctivitis,…"
+      }
+    ]
+  },
+  {
+    "id": "ce9905f35ff",
+    "systems": [
+      "lungs"
+    ],
+    "cover": "",
+    "title": "您能通过饮食让口气更清新吗？",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-22",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/can-you-eat-your-way-to-fresher-breath/",
+    "evidence": "B",
+    "summary": "高纤维膳食是否能减少口臭正在接受检验。“口臭”（halitosis）一词源自拉丁语和希腊语中“异常”的词汇 […]",
+    "body": [
+      {
+        "t": "p",
+        "x": "A high-fiber meal is put to the test to reduce bad breath. The word halitosis is derived from the Latin and Greek terms for “abnormal” […]"
+      }
+    ]
+  },
+  {
+    "id": "cea679fbd57",
+    "systems": [
+      "brain",
+      "immune"
+    ],
+    "cover": "",
+    "title": "斯坦福大学的科学家们发现了一种令人惊喜的海鲜，它可能逆转衰老迹象",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-22",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "evidence": "B",
+    "summary": "在海鞘中发现的天然化合物可以改善记忆力、减轻脑部炎症，并刺激老年小鼠长出年轻的毛发……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.…"
+      }
+    ]
+  },
+  {
     "id": "c0fdc47db13",
     "systems": [
       "whole"
