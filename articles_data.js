@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c15425e7801",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/adolescent-health_screen-time_television_and_daily_routine_2_minute_medicine.webp",
+    "title": "Parent Questionnaire Flags Teens at Risk From Problematic Screen Use",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-23",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/parent-questionnaire-flags-teens-at-risk-from-problematic-screen-use/",
+    "evidence": "A",
+    "summary": "1. Adolescents identified as high risk on a nine-item parent survey had more emotional problems, behavioral issues,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Adolescents identified as high risk on a nine-item parent survey had more emotional problems, behavioral issues,…"
+      }
+    ]
+  },
+  {
+    "id": "c2bd5c11151",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "Atomic-scale images map a brain receptor that could guide the search for addiction treatments",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-23",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-atomic-scale-images-brain-receptor.html",
+    "evidence": "B",
+    "summary": "A team of University of Montana researchers in the College of Science recently provided the first atomic-scale images of a poorly understood brain…",
+    "body": [
+      {
+        "t": "p",
+        "x": "A team of University of Montana researchers in the College of Science recently provided the first atomic-scale images of a poorly understood brain…"
+      }
+    ]
+  },
+  {
     "id": "c2f99b9919a",
     "systems": [
       "brain"
@@ -39,6 +81,49 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "To assess how a natural disaster during pregnancy relates to a child's later experiences of stress,…"
+      }
+    ]
+  },
+  {
+    "id": "c94879fd1a5",
+    "systems": [
+      "brain",
+      "heart"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!HSxs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f596f8b-6fe7-4326-8725-c84d71dd8207_1672x941.png",
+    "title": "Your Heart Has Estrogen Receptors. So Does Your Brain. Why Didn’t Anyone Tell You?",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-23",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/your-heart-has-estrogen-receptors",
+    "evidence": "C",
+    "summary": "The fascinating science of how estrogen communicates with your heart, brain, and gut,…",
+    "body": [
+      {
+        "t": "p",
+        "x": "The fascinating science of how estrogen communicates with your heart, brain, and gut,…"
+      }
+    ]
+  },
+  {
+    "id": "c9c11678fac",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "Looking for a family doctor? Here are some tips from the trenches",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-23",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-family-doctor-trenches.html",
+    "evidence": "B",
+    "summary": "He doesn't like to do it, but Dr. Tracy Hendershot will sometimes turn down taking on a new patient because he knows they won't come to see him.",
+    "body": [
+      {
+        "t": "p",
+        "x": "He doesn't like to do it, but Dr. Tracy Hendershot will sometimes turn down taking on a new patient because he knows they won't come to see him."
       }
     ]
   },
@@ -85,6 +170,49 @@ window.ARTICLES = [
     ]
   },
   {
+    "id": "c4e75627997",
+    "systems": [
+      "brain",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "Eating less sugar early in life may protect your mental health for decades",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-22",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+    "evidence": "B",
+    "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting…",
+    "body": [
+      {
+        "t": "p",
+        "x": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting…"
+      }
+    ]
+  },
+  {
+    "id": "c8333120b05",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!juOo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00d0d7c1-84a6-430f-ae9a-306158add949_1456x816.jpeg",
+    "title": "Why I Took Off My Trackers",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-22",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/why-i-took-off-my-trackers",
+    "evidence": "C",
+    "summary": "A month of knowing instead of measuring",
+    "body": [
+      {
+        "t": "p",
+        "x": "A month of knowing instead of measuring"
+      }
+    ]
+  },
+  {
     "id": "c88bbc8023b",
     "systems": [
       "whole"
@@ -123,6 +251,27 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "In children and adolescents with birch pollen-induced allergic rhino conjunctivitis,…"
+      }
+    ]
+  },
+  {
+    "id": "ce07cac09cc",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!VOgj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc105e58b-4549-45e7-be9f-3f257bc27f43_1200x628.jpeg",
+    "title": "5 last-minute gifts for the crunchy ones (backed by the science)",
+    "org": "The RightDose",
+    "author": "The RightDose",
+    "date": "2026-12-22",
+    "sourceName": "rightshop.substack.com",
+    "sourceUrl": "https://rightshop.substack.com/p/5-last-minute-gifts-for-the-crunchy",
+    "evidence": "C",
+    "summary": "This publication is for people who care about what goes into your body.",
+    "body": [
+      {
+        "t": "p",
+        "x": "This publication is for people who care about what goes into your body."
       }
     ]
   },
@@ -271,6 +420,48 @@ window.ARTICLES = [
       {
         "t": "p",
         "x": "The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with…"
+      }
+    ]
+  },
+  {
+    "id": "c8bfd532608",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!17sv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf32fa64-4710-47e4-a23d-6b352d9f85aa_1400x350.jpeg",
+    "title": "Living with a V@gina",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-21",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/living-with-a-vgina",
+    "evidence": "C",
+    "summary": "Why the silence meant to protect our daughters ends up hurting them, from age six to sixty",
+    "body": [
+      {
+        "t": "p",
+        "x": "Why the silence meant to protect our daughters ends up hurting them, from age six to sixty"
+      }
+    ]
+  },
+  {
+    "id": "c430c773339",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://substackcdn.com/image/fetch/$s_!-IIP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58992e12-ea37-4ccc-a5ea-e3293387cf4a_1456x816.jpeg",
+    "title": "You Deserved an Hour. I Had Minutes.",
+    "org": "Dr. Mary Claire",
+    "author": "Dr. Mary Claire Haver",
+    "date": "2026-12-20",
+    "sourceName": "drmaryclairehaver.substack.com",
+    "sourceUrl": "https://drmaryclairehaver.substack.com/p/you-deserved-an-hour-i-had-minutes",
+    "evidence": "C",
+    "summary": "What I wish every woman in midlife knew about her doctor’s clock, from the doctor who was watching it",
+    "body": [
+      {
+        "t": "p",
+        "x": "What I wish every woman in midlife knew about her doctor’s clock, from the doctor who was watching it"
       }
     ]
   },
