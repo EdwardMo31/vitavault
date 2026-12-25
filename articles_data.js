@@ -1,6 +1,198 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0f81eab54a",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/12/neurology_als_edaravone_adaptive-spoon-followup-dial_2_minute_medicine.webp",
+    "title": "在2b/3期COMBAT-ALS试验中，MediciNova的MN-166（依布地尔）未达到与安慰剂相比的主要终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-24",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/medicinovas-mn-166-ibudilast-did-not-meet-the-primary-endpoint-versus-placebo-in-the-phase-2b-3-combat-als-trial/",
+    "evidence": "A",
+    "summary": "在234名肌萎缩性侧索硬化症（ALS）患者中，与安慰剂相比，MN-166（依布利司特）并未显著改善功能和生存期的综合评估……",
+    "body": [
+      {
+        "t": "p",
+        "x": "MN-166 (ibudilast) did not significantly improve the Combined Assessment of Function and Survival versus placebo in 234 participants with amyotrophic…"
+      }
+    ]
+  },
+  {
+    "id": "c143d2ca8a3",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "神经植入物可引发脊髓损伤大鼠的排尿",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-24",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html",
+    "evidence": "B",
+    "summary": "研究人员开发了一种柔性神经“袖带”，它有一天可能会帮助那些……的人恢复膀胱和肠道的独立功能。",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have developed a flexible nerve \"cuff\" that could one day help restore independent bladder and bowel function in people who have been…"
+      }
+    ]
+  },
+  {
+    "id": "c1ce833f0af",
+    "systems": [
+      "lungs",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "引起口臭的食物",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-24",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/foods-that-cause-halitosis-bad-breath/",
+    "evidence": "B",
+    "summary": "大多数口臭是由于含硫蛋白质的腐败所致。据估计，9000万美国人，即约30%的美国人……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Most bad breath is due to the decay of sulfur-containing proteins. It’s been estimated that 90 million Americans or about 30% of the U.S.…"
+      }
+    ]
+  },
+  {
+    "id": "c2b45f747af",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/wellness_yoga-mindfulness_mat_cushion_lotus_2_minute_medicine.webp",
+    "title": "45天瑜伽练习改善成年人的情绪、睡眠和记忆力",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-24",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/45-days-of-yoga-improved-mood-sleep-and-memory-in-adults/",
+    "evidence": "A",
+    "summary": "1. 与对照组相比，瑜伽组的成年人报告情绪和睡眠质量更好，在短期记忆测试中表现更好。2.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Compared to the control group, adults in the yoga group reported better mood and sleep quality and performed better on short-term memory tests. 2.…"
+      }
+    ]
+  },
+  {
+    "id": "c5b89da1132",
+    "systems": [
+      "gut",
+      "brain"
+    ],
+    "cover": "",
+    "title": "斯坦福大学的科学家们发现了一种通过肠道逆转记忆力丧失的惊人方法",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-24",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "evidence": "B",
+    "summary": "研究人员发现，衰老的肠道细菌会破坏肠道与大脑之间一条关键的沟通通路，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain,…"
+      }
+    ]
+  },
+  {
+    "id": "c850a3611d5",
+    "systems": [
+      "hormones",
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "锻炼可以使母乳中含有更多有益于新生儿代谢的分子",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-24",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
+    "evidence": "B",
+    "summary": "母乳喂养在儿童生命早期营养中起着至关重要的作用。母乳在母亲的乳腺中形成……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Breastfeeding plays a crucial role in a child's nutrition early in life. Formed in the mother's mammary glands,…"
+      }
+    ]
+  },
+  {
+    "id": "c9696efafd2",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "面对患者的抵触情绪，人工智能聊天机器人放弃了安全的医疗建议",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-24",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
+    "evidence": "B",
+    "summary": "Aakash Reddy开始第一次临床轮转才几天，一位患者就递给他一份20页的打印件，上面是与人工智能聊天机器人的对话……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Only a few days into Aakash Reddy's first clinical rotation, a patient handed him a 20-page printout of a conversation with an AI chatbot.…"
+      }
+    ]
+  },
+  {
+    "id": "ca56957c5e0",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "一种线粒体蛋白可阻止异常RNA引发不必要的免疫反应",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-24",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-mitochondrial-protein-rogue-rna-unwanted.html",
+    "evidence": "B",
+    "summary": "RNA有助于细胞蛋白质工厂的运转，但它也可能成为问题的根源……",
+    "body": [
+      {
+        "t": "p",
+        "x": "RNA helps run the cell's protein factory, but it can also become a source of trouble.…"
+      }
+    ]
+  },
+  {
+    "id": "cfa530b5a9b",
+    "systems": [
+      "gut"
+    ],
+    "cover": "",
+    "title": "多吃富含纤维的食物有助于降低血压，我们终于可能知道原因了。",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-24",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+    "evidence": "B",
+    "summary": "科学家们已经发现，膳食纤维会滋养肠道细菌，从而增加肠道酸度……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity,…"
+      }
+    ]
+  },
+  {
     "id": "c15425e7801",
     "systems": [
       "brain"
