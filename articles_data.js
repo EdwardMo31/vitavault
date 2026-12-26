@@ -1,6 +1,49 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c116181d34a",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/general-surgery_bariatric-surgery_stomach_balance_scale_2_minute_medicine.webp",
+    "title": "与患者特征变化相关的住院减肥手术趋势",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-25",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/inpatient-bariatric-procedure-trends-linked-to-changing-patient-profiles/",
+    "evidence": "A",
+    "summary": "1. 在这项回顾性连续横断面研究中，使用了2013年美国国家住院患者样本（NIS）数据库的出院数据……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In this retrospective serial cross-sectional study that utilized discharge data from the US National Inpatient Sample (NIS) database from 2013…"
+      }
+    ]
+  },
+  {
+    "id": "c633e03c586",
+    "systems": [
+      "brain",
+      "hormones"
+    ],
+    "cover": "",
+    "title": "街区夜间照明更明亮与大脑衰老加速有关",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-25",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+    "evidence": "B",
+    "summary": "我们身体的昼夜节律会根据24小时的明暗周期进行微调……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day.…"
+      }
+    ]
+  },
+  {
     "id": "c0f81eab54a",
     "systems": [
       "whole"
