@@ -1,6 +1,69 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c24f8713336",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "您的生物年龄可能在早餐和睡前之间发生数年的变化",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-26",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html",
+    "evidence": "B",
+    "summary": "衰老时钟根据DNA上的化学标记或体内主要活跃的基因来估算一个人的生物年龄……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Aging clocks that estimate a person's biological age based on what the chemical tags on DNA look like or which genes are active in the body mostly…"
+      }
+    ]
+  },
+  {
+    "id": "c4f810e3949",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "研究发现，父母的睡眠时长可以预测孩子以后的睡眠时长",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-26",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-parents-children.html",
+    "evidence": "B",
+    "summary": "睡眠问题、焦虑和抑郁往往同时出现，在某些情况下会影响同一个家庭的多个成员……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Sleep problems, anxiety and depression often emerge together, in some cases affecting more than one member of the same family.…"
+      }
+    ]
+  },
+  {
+    "id": "cee8fbe3ffe",
+    "systems": [
+      "brain"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/second%20batch%20featured/psychiatry_schizophrenia_care_gap_bridge_2_minute_medicine.webp",
+    "title": "基于远程医疗的模型可能会改善抑郁症退伍军人抑郁症护理的连续性",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-26",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/a-telehealth-based-model-may-improve-continuity-of-depression-care-among-veterans-with-depression/",
+    "evidence": "A",
+    "summary": "1. 在一项回顾性队列研究中，对2019年至2023年间新诊断患有抑郁症的140,218名退伍军人进行了评估，以了解……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. In a retrospective cohort study, 140,218 veterans who were newly diagnosed with depression between 2019 and 2023 were evaluated to see if the…"
+      }
+    ]
+  },
+  {
     "id": "c116181d34a",
     "systems": [
       "whole"
