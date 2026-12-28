@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c6858cdb511",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-27",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+    "evidence": "B",
+    "summary": "The various health benefits of physical activity are widely known and well-documented.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "The various health benefits of physical activity are widely known and well-documented.…"
+      }
+    ]
+  },
+  {
+    "id": "cca07aa1614",
+    "systems": [
+      "heart"
+    ],
+    "cover": "",
+    "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 营养",
+    "date": "2026-12-27",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+    "evidence": "B",
+    "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it.…"
+      }
+    ]
+  },
+  {
     "id": "c24f8713336",
     "systems": [
       "whole"
