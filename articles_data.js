@@ -1,6 +1,154 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2df1df98bd",
+    "systems": [
+      "senses"
+    ],
+    "cover": "",
+    "title": "有报道称，热门的LED面罩会导致灼伤和视力问题",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-28",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
+    "evidence": "B",
+    "summary": "在出现烧伤和视力问题报告后，联邦政府正在审查一种使用光线来治疗皱纹和痤疮的流行家用面膜。美国……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Popular at-home face masks that use light to treat wrinkles and acne are under federal review after reports of burns and vision problems. The U.S.…"
+      }
+    ]
+  },
+  {
+    "id": "c351cd3a114",
+    "systems": [
+      "heart"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/cardiology_stents_mesh_stent_vessel_2_minute_medicine.webp",
+    "title": "FDA批准InspireMD的CGuard原装颈动脉支架系统用于颈动脉支架植入术",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-28",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/fda-approves-inspiremds-original-cguard-carotid-stent-system-for-carotid-artery-stenting/",
+    "evidence": "A",
+    "summary": "该公司表示，FDA已批准InspireMD的CGuard原始系统用于颈动脉支架植入……",
+    "body": [
+      {
+        "t": "p",
+        "x": "The FDA approved InspireMD’s original CGuard system for carotid artery stenting, the company said.…"
+      }
+    ]
+  },
+  {
+    "id": "c3d46184082",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/12/medical-informatics_clinical-ai-roundup_gait-cardiac-mri_insole-foldout_2_minute_medicine.webp",
+    "title": "2MM：人工智能综述——人工智能个性化铁剂剂量、胸部X光预测骨折、医疗保健在人工智能应用方面滞后以及新生儿筛查提示生长受限 [2026年12月28日]",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-28",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/2mm-ai-roundup-ai-personalizes-iron-doses-chest-x-rays-predict-fractures-health-care-lags-in-ai-use-and-newborn-screens-flag-growth-restriction-december-28th-2026/",
+    "evidence": "A",
+    "summary": "1. 一个机器学习模型能够预测每位女性个体将吸收多少铁。2.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. A machine learning model was able to predict how much iron each individual woman would absorb. 2.…"
+      }
+    ]
+  },
+  {
+    "id": "c4180e41bc8",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "校长表示，学校禁止使用手机有助于遏制网络欺凌并促进心理健康",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-28",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html",
+    "evidence": "B",
+    "summary": "学校禁止使用手机是否有助于遏制网络欺凌并改善学生的福祉？",
+    "body": [
+      {
+        "t": "p",
+        "x": "Can cellphone bans at school help curb cyberbullying and improve students' well-being?"
+      }
+    ]
+  },
+  {
+    "id": "c77e563e80f",
+    "systems": [
+      "muscles"
+    ],
+    "cover": "",
+    "title": "新型生物打印方法可构建带有微小血管的骨骼肌模型",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-28",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-bioprinting-method-skeletal-muscle-tiny.html",
+    "evidence": "B",
+    "summary": "再生医学已成为现代医疗保健中日益重要的领域……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Regenerative medicine has become an increasingly important field of modern health care.…"
+      }
+    ]
+  },
+  {
+    "id": "c9920a34904",
+    "systems": [
+      "immune"
+    ],
+    "cover": "",
+    "title": "一种常见矿物质可能握有抑制肠道炎症的关键",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-28",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+    "evidence": "B",
+    "summary": "研究人员发现，硒有助于激活一种生物开关，使免疫系统能够消解炎症并恢复……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore…"
+      }
+    ]
+  },
+  {
+    "id": "c9a00425f45",
+    "systems": [
+      "brain",
+      "muscles"
+    ],
+    "cover": "",
+    "title": "短短20分钟的冥想如何帮助您减少犯错",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 健身",
+    "date": "2026-12-28",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+    "evidence": "B",
+    "summary": "只需20分钟的冥想，就能增强与识别错误相关的大脑活动……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes.…"
+      }
+    ]
+  },
+  {
     "id": "c6858cdb511",
     "systems": [
       "brain"
