@@ -1,6 +1,49 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c2326c2f165",
+    "systems": [
+      "lungs",
+      "immune"
+    ],
+    "cover": "",
+    "title": "RSV 疫苗的有效性有所下降，但仍可在两个季节内提供保护",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-29",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+    "evidence": "B",
+    "summary": "尽管随着接种疫苗的时间越长，其有效性越低，但呼吸道合胞病毒（RSV）疫苗接种可提供针对……的保护。",
+    "body": [
+      {
+        "t": "p",
+        "x": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against…"
+      }
+    ]
+  },
+  {
+    "id": "c36c2a0a0d5",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "燃烧熏香比吸烟更糟吗？",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-29",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/is-burning-incense-worse-than-smoking/",
+    "evidence": "B",
+    "summary": "研究发现，燃烧熏香产生的颗粒物大约是燃烧香烟的四倍……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Burning incense has been found to generate about four times the particulate matter as burning cigarettes.…"
+      }
+    ]
+  },
+  {
     "id": "c2df1df98bd",
     "systems": [
       "senses"
