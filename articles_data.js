@@ -1,6 +1,70 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c4693fbd20a",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/09/second%20batch%20featured/healthcare_ai_prescription_renewal_pilot_2_minute_medicine.webp",
+    "title": "在工作中，医护工作者使用人工智能的程度落后于其他工作者",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-30",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/health-care-workers-lag-behind-other-workers-in-using-ai-at-work/",
+    "evidence": "A",
+    "summary": "1. 在日常工作中，医护人员使用人工智能的频率低于其他工作人员。2. 使用人工智能可以减轻行政负担，并有助于医疗保健……",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. Healthcare workers used AI less than other workers for everyday tasks 2. AI use could alleviate administrative burdens and could help healthcare…"
+      }
+    ]
+  },
+  {
+    "id": "cc27bb88564",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "不要让除夕夜成为不安全的庆祝活动",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-30",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
+    "evidence": "B",
+    "summary": "专家警告称，跨年夜是节日欢乐的最后高潮，但可能会因急诊室就诊而蒙上阴影……",
+    "body": [
+      {
+        "t": "p",
+        "x": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn.…"
+      }
+    ]
+  },
+  {
+    "id": "cf426a81046",
+    "systems": [
+      "muscles",
+      "brain"
+    ],
+    "cover": "",
+    "title": "运动对大脑的保护作用的秘密可能就隐藏在您的血液中",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2026-12-30",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+    "evidence": "B",
+    "summary": "科学家们发现，运动会使微小循环颗粒富含一种肌肉产生的蛋白质，这种蛋白质有助于保护记忆力……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory.…"
+      }
+    ]
+  },
+  {
     "id": "c2326c2f165",
     "systems": [
       "lungs",
