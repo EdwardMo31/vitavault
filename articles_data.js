@@ -1,6 +1,133 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c038b2dc35c",
+    "systems": [
+      "senses"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/ophthalmology_dry-eye_eye_drop_compress_2_minute_medicine.webp",
+    "title": "欧康维视报告称，acoltremon眼用滴剂在中国进行的III期干眼症试验达到了主要终点",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-31",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/ocumension-reports-that-acoltremon-eye-drops-met-the-primary-endpoint-in-a-phase-iii-dry-eye-trial-in-china/",
+    "evidence": "A",
+    "summary": "Ocumension Therapeutics表示，其Acoltremon滴眼液在中国的一项晚期干眼症试验中达到了主要终点……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Ocumension Therapeutics said its acoltremon eye drops met the primary endpoint in a late-stage dry eye trial in China.…"
+      }
+    ]
+  },
+  {
+    "id": "c0bfd3520ef",
+    "systems": [
+      "whole"
+    ],
+    "cover": "https://www.2minutemedicine.com/wp-content/uploads/2026/10/genetics_phenylketonuria_newborn_foot_screening_card_2_minute_medicine.webp",
+    "title": "新生儿筛查代谢物提示生长受限婴儿和重度先兆子痫",
+    "org": "2 Minute Medicine",
+    "author": "2 Minute Medicine",
+    "date": "2026-12-31",
+    "sourceName": "2minutemedicine.com",
+    "sourceUrl": "https://www.2minutemedicine.com/newborn-screening-metabolites-flagged-growth-restricted-babies-and-severe-preeclampsia/",
+    "evidence": "A",
+    "summary": "1. 人工智能算法和代谢物有助于识别生长受限的新生儿。2.…",
+    "body": [
+      {
+        "t": "p",
+        "x": "1. An AI algorithm and metabolites could help identify newborns that are growth restricted. 2.…"
+      }
+    ]
+  },
+  {
+    "id": "c19f23b28d1",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "南非确诊一名来自越南的旅客感染寨卡病毒",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-31",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
+    "evidence": "B",
+    "summary": "南非表示，一名从越南返回的旅客被确诊感染寨卡病毒，但没有证据表明存在本地传播。",
+    "body": [
+      {
+        "t": "p",
+        "x": "South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission."
+      }
+    ]
+  },
+  {
+    "id": "c39e4c73215",
+    "systems": [
+      "senses",
+      "lungs"
+    ],
+    "cover": "",
+    "title": "研究表明，创建自己的健身播放列表是一个明智的建议",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-31",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-playlist-advice.html",
+    "evidence": "B",
+    "summary": "今年，Austin Head在佩戴20磅（9公斤）负重的情况下，在一分钟和三分钟内完成了最多弓步，创下两项吉尼斯世界纪录……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Austin Head set two Guinness World Records this year for the most lunges within one and three minutes while wearing a 20-pound (9-kilogram) weighted…"
+      }
+    ]
+  },
+  {
+    "id": "c9da392bddf",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "新研究揭示了关键基因如何帮助塑造发育中的人类脊柱",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2026-12-31",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
+    "evidence": "B",
+    "summary": "HOX基因是一个由39个基因组成的家族，它们帮助细胞确定自己属于发育中的身体的哪个部位，例如颈部、胸部或下背部……",
+    "body": [
+      {
+        "t": "p",
+        "x": "HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back.…"
+      }
+    ]
+  },
+  {
+    "id": "cddc42ba8d2",
+    "systems": [
+      "whole"
+    ],
+    "cover": "",
+    "title": "投资于员工健康可以获得3比1的回报",
+    "org": "NutritionFacts",
+    "author": "NutritionFacts.org",
+    "date": "2026-12-31",
+    "sourceName": "nutritionfacts.org",
+    "sourceUrl": "https://nutritionfacts.org/blog/investing-in-employee-wellness-can-pay-off-3-to-1/",
+    "evidence": "B",
+    "summary": "工作场所健康计划的平均投资回报率（ROI）为3，即每投资1美元可获得3美元的回报……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Workplace wellness programs report an average return on investment (ROI) of 3, returning $3 for every $1 invested.…"
+      }
+    ]
+  },
+  {
     "id": "c4693fbd20a",
     "systems": [
       "whole"
