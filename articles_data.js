@@ -1,6 +1,48 @@
 // VitalVault 知识数据 —— 由 collect.py 自动维护（请勿手动编辑）
 window.ARTICLES = [
   {
+    "id": "c0c62fd3d11",
+    "systems": [
+      "brain"
+    ],
+    "cover": "",
+    "title": "科学家首次确定了与抑郁症相关的两种脑细胞",
+    "org": "ScienceDaily",
+    "author": "ScienceDaily 心理",
+    "date": "2027-01-01",
+    "sourceName": "sciencedaily.com",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+    "evidence": "B",
+    "summary": "科学家们已经确定了抑郁症患者大脑中存在两种基因活性发生改变的脑细胞，……",
+    "body": [
+      {
+        "t": "p",
+        "x": "Scientists have identified two types of brain cells with altered gene activity in people with depression,…"
+      }
+    ]
+  },
+  {
+    "id": "c5727366db1",
+    "systems": [
+      "nutrition"
+    ],
+    "cover": "",
+    "title": "“无烟一代”法案在英国生效",
+    "org": "Medical Xpress",
+    "author": "Medical Xpress",
+    "date": "2027-01-01",
+    "sourceName": "medicalxpress.com",
+    "sourceUrl": "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html",
+    "evidence": "B",
+    "summary": "一项新法律将于周五在英国全境生效，旨在培养一代永远不会被法律允许购买……的年轻人。",
+    "body": [
+      {
+        "t": "p",
+        "x": "A new law enters into force Friday across the U.K., aiming to create a new generation of young adults who will never be legally allowed to buy…"
+      }
+    ]
+  },
+  {
     "id": "c038b2dc35c",
     "systems": [
       "senses"
